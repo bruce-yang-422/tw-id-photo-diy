@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-title-zh="隱私權政策｜台灣證件照 DIY" data-title-en="Privacy policy | TW ID Photo DIY"
+  data-description-zh="台灣證件照 DIY 的隱私權政策：照片只在你的裝置上處理，不上傳、不使用 Cookie，也不追蹤。" data-description-en="Privacy policy for TW ID Photo DIY: photos are processed on your device. No uploads, no cookies, no tracking.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="台灣證件照 DIY 的隱私權政策：照片只在你的裝置上處理，不上傳、不使用 Cookie，也不追蹤。">
+  <meta name="theme-color" content="#f6f8fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <title>隱私權政策｜台灣證件照 DIY</title>
+  <script>
+    // Apply saved theme and language before first paint. ?lang=en|zh in the URL wins.
+    try {
+      const root = document.documentElement;
+      const theme = localStorage.getItem("tw-id-photo-theme");
+      if (theme === "light" || theme === "dark") root.dataset.theme = theme;
+      const param = new URLSearchParams(location.search).get("lang");
+      const saved = localStorage.getItem("tw-id-photo-language");
+      const lang = param === "en" || param === "zh" ? param : saved && !saved.startsWith("zh") ? "en" : "zh";
+      root.dataset.pageLang = lang;
+      if (lang === "en") root.lang = "en";
+    } catch { /* Storage can be disabled. */ }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2M4.6 4.6l1.4 1.4m12 12 1.4 1.4M2.5 12h2m15 0h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+      <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></symbol>
+      <symbol id="icon-alert" viewBox="0 0 24 24"><path d="M10.3 4.2 2.9 17.5A2 2 0 0 0 4.6 20.5h14.8a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0Z"/><path d="M12 9.5v4.5M12 17v.1"/></symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 2.9 8 7 9.5 4.1-1.5 7-5.2 7-9.5V6Z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    </defs>
+  </svg>
+  <header class="top">
+    <div class="wrap top-bar">
+      <a class="brand brand-link" href="index.html">
+        <img class="mark" src="assets/icons/logo.svg" alt="" width="36" height="36">
+        <span class="lang-zh">台灣證件照 DIY</span><span class="lang-en">TW ID Photo DIY</span>
+      </a>
+      <div class="top-actions">
+        <div class="page-lang" id="page-lang" role="group" aria-label="語言 / Language">
+          <button type="button" data-page-lang="zh" lang="zh-Hant" aria-pressed="true">中文</button>
+          <button type="button" data-page-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-circle" id="theme-toggle" aria-label="深色模式" aria-pressed="false">
+          <svg class="ui-icon theme-icon-moon" aria-hidden="true"><use href="#icon-moon"/></svg>
+          <svg class="ui-icon theme-icon-sun" aria-hidden="true"><use href="#icon-sun"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page-hero">
+      <span class="eyebrow"><span class="lang-zh">法律資訊</span><span class="lang-en">Legal</span></span>
+      <h1><span class="lang-zh">隱私權政策</span><span class="lang-en">Privacy policy</span></h1>
+      <p><span class="lang-zh">說明本工具如何處理你的照片與瀏覽器設定。</span><span class="lang-en">How this tool handles your photos and browser settings.</span></p>
+      <p class="page-meta"><span class="lang-zh">生效日期：2026 年 12 月 1 日</span><span class="lang-en">Effective date: December 1, 2026</span></p>
+    </div>
+
+    <div class="prose">
+      <p class="callout">
+        <svg class="ui-icon" aria-hidden="true"><use href="#icon-shield"/></svg>
+        <span class="lang-zh"><strong>重點摘要：</strong>你的照片只在瀏覽器裡處理，不會上傳到任何伺服器。本工具不使用 Cookie、分析工具或廣告追蹤。</span>
+        <span class="lang-en"><strong>Summary:</strong> your photo is processed in your browser and is never uploaded to a server. This tool uses no cookies, analytics, or ad tracking.</span>
+      </p>
+
+      <section class="card" id="scope">
+        <h2><span class="lang-zh">1. 適用範圍</span><span class="lang-en">1. Scope</span></h2>
+        <p class="lang-zh">本政策適用於「台灣證件照 DIY」（以下稱「本工具」）的網站與離線版本。本工具由 [營運者名稱] 營運。</p>
+        <p class="lang-en">This policy applies to the website and offline copies of TW ID Photo DIY (the "tool"). The tool is operated by [Operator name].</p>
+      </section>
+
+      <section class="card" id="photos">
+        <h2><span class="lang-zh">2. 照片如何處理</span><span class="lang-en">2. How photos are handled</span></h2>
+        <ul class="lang-zh">
+          <li>你選取或拖放的照片只載入瀏覽器的記憶體，裁切、排版與 JPG 輸出全部在你的裝置上完成。</li>
+          <li>本工具沒有後端伺服器，不會把照片或任何影像資料傳送出去。</li>
+          <li>關閉或重新整理頁面後，照片就從記憶體中釋放，本工具不會保存。</li>
+          <li>你下載的 JPG 存在你的裝置上，由你自行保管。</li>
+        </ul>
+        <ul class="lang-en">
+          <li>A photo you choose or drop is loaded into your browser's memory. Cropping, layout, and JPG export all happen on your device.</li>
+          <li>The tool has no back-end server and never sends your photo or any image data anywhere.</li>
+          <li>When you close or reload the page, the photo is released from memory. The tool does not keep it.</li>
+          <li>JPG files you download are saved on your device and stay under your control.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="storage">
+        <h2><span class="lang-zh">3. 儲存在瀏覽器的設定</span><span class="lang-en">3. Settings stored in your browser</span></h2>
+        <p class="lang-zh">為了記住你的偏好，本工具會在瀏覽器的本機儲存空間（localStorage）保存兩項設定：</p>
+        <p class="lang-en">To remember your preferences, the tool saves two settings in your browser's local storage:</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th><span class="lang-zh">名稱</span><span class="lang-en">Name</span></th><th><span class="lang-zh">內容</span><span class="lang-en">Contents</span></th></tr></thead>
+            <tbody>
+              <tr><td><code>tw-id-photo-language</code></td><td><span class="lang-zh">介面語言，例如 zh-Hant</span><span class="lang-en">Interface language, such as en</span></td></tr>
+              <tr><td><code>tw-id-photo-theme</code></td><td><span class="lang-zh">你手動選擇的深色或淺色模式</span><span class="lang-en">The light or dark theme you picked manually</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="lang-zh">這些設定不含個人資料，只存在你的瀏覽器，不會傳送給任何人。你可以在瀏覽器設定中清除本網站的資料來刪除它們。</p>
+        <p class="lang-en">These settings contain no personal data, stay in your browser, and are never sent to anyone. To delete them, clear this site's data in your browser settings.</p>
+      </section>
+
+      <section class="card" id="tracking">
+        <h2><span class="lang-zh">4. Cookie 與追蹤</span><span class="lang-en">4. Cookies and tracking</span></h2>
+        <p class="lang-zh">本工具不使用 Cookie、網站分析工具、廣告或任何第三方追蹤程式碼，也不載入外部字型或腳本。</p>
+        <p class="lang-en">The tool uses no cookies, web analytics, ads, or third-party tracking code, and it loads no external fonts or scripts.</p>
+      </section>
+
+      <section class="card" id="hosting">
+        <h2><span class="lang-zh">5. 網站代管與存取紀錄</span><span class="lang-en">5. Hosting and access logs</span></h2>
+        <p class="lang-zh">若你透過網路開啟本工具，網站代管服務商可能依其政策記錄一般的存取紀錄，例如 IP 位址、瀏覽器類型與存取時間。這些紀錄不包含你的照片。使用下載到裝置上的離線版本時，則不會產生這類紀錄。</p>
+        <p class="lang-en">If you open the tool online, the hosting provider may keep standard access logs under its own policy, such as IP address, browser type, and time of access. These logs never contain your photo. Using an offline copy saved on your device creates no such logs.</p>
+      </section>
+
+      <section class="card" id="links">
+        <h2><span class="lang-zh">6. 外部連結</span><span class="lang-en">6. External links</span></h2>
+        <p class="lang-zh">本工具連結到政府機關的規格頁面與超商沖印說明等外部網站。前往這些網站後，適用該網站的隱私權政策。</p>
+        <p class="lang-en">The tool links to external sites, such as government requirement pages and convenience-store printing guides. Those sites' own privacy policies apply once you visit them.</p>
+      </section>
+
+      <section class="card" id="children">
+        <h2><span class="lang-zh">7. 兒童的照片</span><span class="lang-en">7. Children's photos</span></h2>
+        <p class="lang-zh">為兒童製作證件照時，請由家長或監護人操作。兒童的照片和其他照片一樣，只在你的裝置上處理。</p>
+        <p class="lang-en">A parent or guardian should make ID photos for children. Children's photos are processed on your device like any other photo.</p>
+      </section>
+
+      <section class="card" id="changes">
+        <h2><span class="lang-zh">8. 政策變更</span><span class="lang-en">8. Changes to this policy</span></h2>
+        <p class="lang-zh">本政策更新時，我們會修改本頁並更新上方的生效日期。</p>
+        <p class="lang-en">When this policy changes, we will update this page and the effective date above.</p>
+      </section>
+
+      <section class="card" id="contact">
+        <h2><span class="lang-zh">9. 聯絡我們</span><span class="lang-en">9. Contact</span></h2>
+        <p class="lang-zh">對本政策有任何問題，請來信 [聯絡信箱]。</p>
+        <p class="lang-en">If you have questions about this policy, email [Contact email].</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <nav class="footer-nav" aria-label="更多資訊 / More information">
+        <a href="index.html"><span class="lang-zh">開啟工具</span><span class="lang-en">Open the tool</span></a>
+        <a href="guide.html"><span class="lang-zh">證件照規格</span><span class="lang-en">Photo requirements</span></a>
+        <a href="faq.html"><span class="lang-zh">常見問題</span><span class="lang-en">FAQ</span></a>
+        <a href="privacy.html" aria-current="page"><span class="lang-zh">隱私權政策</span><span class="lang-en">Privacy policy</span></a>
+        <a href="terms.html"><span class="lang-zh">使用條款</span><span class="lang-en">Terms of use</span></a>
+    </nav>
+    <p class="hint"><span class="lang-zh">構圖與尺寸僅供核對，是否受理以各機關的申辦規定為準。</span><span class="lang-en">Use the guides to check framing and size. Each receiving authority decides whether to accept a photo.</span></p>
+  </footer>
+  <script defer src="assets/js/site.js"></script>
+</body>
+</html>

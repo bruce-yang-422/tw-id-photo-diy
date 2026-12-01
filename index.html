@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="在瀏覽器裁切台灣證件照、手動對齊頭頂與下顎，並下載單張 JPG 或 300 DPI 的 4×6 吋相紙排版。照片在裝置上處理。">
+  <meta name="theme-color" content="#f6f8fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <title>台灣證件照 DIY</title>
+  <script>
+    // Apply a saved theme before first paint to avoid a flash of the wrong colors.
+    try {
+      const theme = localStorage.getItem("tw-id-photo-theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch { /* Storage can be disabled. */ }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="icon-portrait" viewBox="0 0 24 24">
+        <path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/>
+        <circle cx="12" cy="9" r="2.8"/>
+        <path d="M7 17c.9-2.3 2.6-3.5 5-3.5s4.1 1.2 5 3.5"/>
+      </symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="3"/>
+        <circle cx="9" cy="9.5" r="1.6"/>
+        <path d="m21 15-4.5-4.5L7 20"/>
+      </symbol>
+      <symbol id="icon-sparkle" viewBox="0 0 24 24">
+        <path d="M12 3.5 13.8 9a2 2 0 0 0 1.2 1.2l5.5 1.8-5.5 1.8a2 2 0 0 0-1.2 1.2L12 20.5 10.2 15A2 2 0 0 0 9 13.8L3.5 12 9 10.2A2 2 0 0 0 10.2 9Z"/>
+      </symbol>
+      <symbol id="icon-single" viewBox="0 0 24 24">
+        <rect x="6" y="3" width="12" height="18" rx="2"/>
+        <circle cx="12" cy="9" r="2"/>
+        <path d="M8.8 16a3.6 3.6 0 0 1 6.4 0"/>
+      </symbol>
+      <symbol id="icon-sheet" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2"/>
+        <path d="M7 9h3v6H7Zm7 0h3v6h-3Z"/>
+      </symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24">
+        <path d="M12 3v11m-4-4 4 4 4-4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>
+      </symbol>
+      <symbol id="icon-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.8"/>
+        <path d="M12 3.2c2.6 2.5 4 5.4 4 8.8s-1.4 6.3-4 8.8c-2.6-2.5-4-5.4-4-8.8s1.4-6.3 4-8.8ZM3.4 12h17.2"/>
+      </symbol>
+      <symbol id="icon-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2.5v2m0 15v2M4.6 4.6l1.4 1.4m12 12 1.4 1.4M2.5 12h2m15 0h2M4.6 19.4 6 18M18 6l1.4-1.4"/>
+      </symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24">
+        <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/>
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 3 5 6v5.5c0 4.3 2.9 8 7 9.5 4.1-1.5 7-5.2 7-9.5V6Z"/>
+        <path d="m9 12 2.2 2.2L15.5 10"/>
+      </symbol>
+      <symbol id="icon-fit" viewBox="0 0 24 24">
+        <path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/>
+        <rect x="8" y="8" width="8" height="8" rx="1"/>
+      </symbol>
+      <symbol id="icon-rotate" viewBox="0 0 24 24">
+        <path d="M20 11a8 8 0 1 0-2.3 5.7"/>
+        <path d="M20 4v7h-7"/>
+      </symbol>
+      <symbol id="icon-reset" viewBox="0 0 24 24">
+        <path d="M4 12a8 8 0 1 0 2.3-5.7L4 8.6"/>
+        <path d="M4 4v4.6h4.6"/>
+      </symbol>
+      <symbol id="icon-flip" viewBox="0 0 24 24">
+        <path d="M12 3v18"/>
+        <path d="M9 6 3 18h6Zm6 0 6 12h-6Z"/>
+      </symbol>
+      <symbol id="icon-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 11v5.5M12 7.6v.1"/>
+      </symbol>
+      <symbol id="icon-alert" viewBox="0 0 24 24">
+        <path d="M10.3 4.2 2.9 17.5A2 2 0 0 0 4.6 20.5h14.8a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0Z"/>
+        <path d="M12 9.5v4.5M12 17v.1"/>
+      </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-6-6 6 6-6 6"/>
+      </symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24">
+        <path d="M14 4h6v6m0-6-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m5 12.5 4.5 4.5L19 7.5"/>
+      </symbol>
+      <symbol id="icon-print" viewBox="0 0 24 24">
+        <path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/>
+        <rect x="7" y="14" width="10" height="7" rx="1"/>
+      </symbol>
+      <symbol id="icon-list" viewBox="0 0 24 24">
+        <path d="M10 6h10M10 12h10M10 18h10"/>
+        <path d="m3.5 6 1.5 1.5L7.5 5M3.5 12l1.5 1.5L7.5 11M3.5 18l1.5 1.5L7.5 17"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="top">
+    <div class="wrap top-bar">
+      <div class="brand">
+        <img class="mark" src="assets/icons/logo.svg" alt="" width="36" height="36">
+        <span data-t="brand">台灣證件照 DIY</span>
+      </div>
+      <div class="top-actions">
+      <button type="button" class="icon-circle" id="theme-toggle" data-aria="theme" aria-pressed="false">
+        <svg class="ui-icon theme-icon-moon" aria-hidden="true"><use href="#icon-moon"/></svg>
+        <svg class="ui-icon theme-icon-sun" aria-hidden="true"><use href="#icon-sun"/></svg>
+      </button>
+      <details class="language-menu" id="language-menu">
+        <summary id="language-toggle" data-aria="language">
+          <svg class="ui-icon" aria-hidden="true"><use href="#icon-globe"/></svg>
+        </summary>
+        <div class="language-options" role="group" data-aria="language">
+          <button type="button" data-lang="zh-Hant" lang="zh-Hant" aria-pressed="true">繁體中文</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+          <button type="button" data-lang="id" lang="id" aria-pressed="false">Bahasa Indonesia</button>
+          <button type="button" data-lang="vi" lang="vi" aria-pressed="false">Tiếng Việt</button>
+          <button type="button" data-lang="th" lang="th" aria-pressed="false">ภาษาไทย</button>
+          <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+          <button type="button" data-lang="ko" lang="ko" aria-pressed="false">한국어</button>
+          <button type="button" data-lang="zh-Hans" lang="zh-Hans" aria-pressed="false">简体中文</button>
+        </div>
+      </details>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div class="hero-copy">
+      <span class="privacy">
+        <svg class="ui-icon" aria-hidden="true"><use href="#icon-shield"/></svg>
+        <span data-t="privacy">照片只在此裝置處理</span>
+      </span>
+      <h1 data-t="title">證件照裁切與排版</h1>
+      <p data-t="intro">選擇證件規格、對齊人像，下載單張證件照或可沖印的 4×6 吋排版。</p>
+      <ol class="steps" id="steps">
+        <li data-step="1"><a href="#setup"><span class="step-dot" aria-hidden="true">1</span><span class="step-label" data-t="document">證件規格</span></a></li>
+        <li data-step="2"><a href="#crop-station"><span class="step-dot" aria-hidden="true">2</span><span class="step-label" data-t="editor">裁切照片</span></a></li>
+        <li data-step="3"><a href="#result"><span class="step-dot" aria-hidden="true">3</span><span class="step-label" data-t="result">預覽與下載</span></a></li>
+      </ol>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 360 280" xmlns="http://www.w3.org/2000/svg">
+          <rect class="art-stage" x="20" y="14" width="300" height="252" rx="26"/>
+          <g class="art-dots">
+            <circle cx="60" cy="50" r="1.4"/><circle cx="80" cy="50" r="1.4"/><circle cx="60" cy="70" r="1.4"/><circle cx="280" cy="230" r="1.4"/><circle cx="260" cy="230" r="1.4"/><circle cx="280" cy="210" r="1.4"/>
+          </g>
+          <rect class="art-photo" x="112" y="42" width="116" height="149" rx="4"/>
+          <circle class="art-person" cx="170" cy="100" r="25"/>
+          <path class="art-person" d="M126 191c4-28 22-43 44-43s40 15 44 43Z"/>
+          <path class="art-guide crown" d="M112 66h116"/>
+          <rect class="art-band" x="112" y="120" width="116" height="14"/>
+          <path class="art-guide" d="M112 120h116M112 134h116"/>
+          <path class="art-center" d="M170 42v149"/>
+          <path class="art-corners" d="M106 58V36h22M212 36h22v22M106 175v22h22M212 197h22v-22"/>
+          <path class="art-dim" d="M112 214h116M112 209v10M228 209v10M250 42v149M245 42h10M245 191h10"/>
+          <text class="art-label" x="170" y="234" text-anchor="middle">35 mm</text>
+          <text class="art-label" x="262" y="121" transform="rotate(90 262 121)" text-anchor="middle">45 mm</text>
+          <g class="art-chip" transform="translate(246 22)">
+            <rect width="96" height="38" rx="19"/>
+            <text x="48" y="24.5" text-anchor="middle">300 DPI</text>
+          </g>
+          <g class="art-chip alt" transform="translate(4 206)">
+            <rect width="104" height="44" rx="14"/>
+            <rect class="art-mini" x="12" y="11" width="30" height="22" rx="3"/>
+            <path class="art-mini-cut" d="M22 11v22M32 11v22"/>
+            <text x="74" y="27.5" text-anchor="middle">4×6″</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <noscript>請啟用 JavaScript 以裁切與下載照片。 Enable JavaScript to crop and download photos.</noscript>
+
+    <section class="card setup" id="setup" aria-labelledby="document-heading">
+      <div class="card-head">
+        <span class="step-badge" data-step-badge="1" aria-hidden="true">1</span>
+        <h2 id="document-heading" data-t="document">證件規格</h2>
+        <span class="pill metric" id="dimensions"></span>
+      </div>
+      <div class="chips" id="doc-chips" role="group" aria-labelledby="document-heading"></div>
+      <select id="document" class="visually-hidden" tabindex="-1" aria-hidden="true"></select>
+      <p class="spec-note">
+        <svg class="ui-icon" aria-hidden="true"><use href="#icon-info"/></svg>
+        <span><span id="requirement"></span> <a id="source" target="_blank" rel="noopener noreferrer"><span data-t="source">規格來源</span><svg class="ui-icon tiny" aria-hidden="true"><use href="#icon-external"/></svg></a></span>
+      </p>
+    </section>
+
+    <div class="workspace">
+      <section class="card station" id="crop-station" aria-labelledby="edit-heading">
+        <div class="card-head">
+          <span class="step-badge" data-step-badge="2" aria-hidden="true">2</span>
+          <h2 id="edit-heading" tabindex="-1" data-t="editor">裁切照片</h2>
+          <div class="head-actions" id="edit-actions" hidden>
+            <label class="switch"><input type="checkbox" id="guide-toggle" role="switch" checked><span data-t="guides">對齊線</span></label>
+            <button type="button" class="button ghost icon-button" data-choose>
+              <svg class="ui-icon" aria-hidden="true"><use href="#icon-file"/></svg>
+              <span data-t="replace">更換照片</span>
+            </button>
+          </div>
+        </div>
+        <input id="file" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
+        <div class="stage" id="stage" role="group" data-aria="stage" aria-describedby="gesture-help">
+          <canvas id="editor" aria-hidden="true" hidden></canvas>
+          <svg id="guides" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" hidden></svg>
+          <div class="empty" id="placeholder">
+            <div class="drop-icon" aria-hidden="true"><svg class="ui-icon"><use href="#icon-portrait"/></svg></div>
+            <strong data-t="drop">將照片拖放到這裡</strong>
+            <p class="hint" data-t="formats">JPG、PNG 或 WebP</p>
+            <div class="empty-actions">
+              <button type="button" class="button primary icon-button" data-choose>
+                <svg class="ui-icon" aria-hidden="true"><use href="#icon-file"/></svg>
+                <span data-t="choose">選擇照片</span>
+              </button>
+              <button type="button" class="button ghost icon-button" id="sample">
+                <svg class="ui-icon" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+                <span data-t="sample">試用範例</span>
+              </button>
+            </div>
+            <svg class="empty-art" viewBox="0 0 140 180" aria-hidden="true">
+              <rect class="empty-art-photo" x="20" y="18" width="100" height="129" rx="3"/>
+              <circle class="empty-art-person" cx="70" cy="66" r="21"/>
+              <path class="empty-art-person" d="M30 147c3-26 19-40 40-40s37 14 40 40Z"/>
+              <path class="empty-art-guide" d="M14 36h112M14 96h112M14 108h112"/>
+              <path class="empty-art-corners" d="M14 32V12h20M106 12h20v20M14 133v20h20M106 153h20v-20"/>
+              <path class="empty-art-dim" d="M20 166h100M20 161v10M120 161v10"/>
+            </svg>
+          </div>
+        </div>
+        <div class="status-row">
+          <p id="status" class="hint" role="status" aria-live="polite"></p>
+          <p id="source-stats" class="hint source-stats" hidden><span data-t="sourceFile">原圖</span> <span id="source-metrics" class="metric"></span></p>
+        </div>
+
+        <div id="adjust" class="adjust" hidden>
+          <div class="toolbar">
+            <button type="button" class="tool" id="fit-crop">
+              <svg class="ui-icon" aria-hidden="true"><use href="#icon-fit"/></svg>
+              <span data-t="fitCrop">填滿裁切框</span>
+            </button>
+            <button type="button" class="tool" id="rotate">
+              <svg class="ui-icon" aria-hidden="true"><use href="#icon-rotate"/></svg>
+              <span data-t="rotate">旋轉 90°</span>
+            </button>
+            <button type="button" class="tool" id="reset">
+              <svg class="ui-icon" aria-hidden="true"><use href="#icon-reset"/></svg>
+              <span data-t="reset">重設位置</span>
+            </button>
+          </div>
+          <div class="slider-grid">
+            <label class="slider" for="zoom"><span class="slider-top"><span data-t="zoom">縮放</span><output id="zoom-value" for="zoom" aria-live="off"></output></span><input id="zoom" type="range" min="20" max="350" value="100"></label>
+            <label class="slider" for="tilt"><span class="slider-top"><span data-t="tilt">角度微調</span><output id="tilt-value" for="tilt" aria-live="off"></output></span><input id="tilt" type="range" min="-15" max="15" step=".2" value="0"></label>
+          </div>
+          <div class="editor-help">
+            <p id="alignment" class="hint tip"></p>
+            <p id="gesture-help" class="hint tip" data-t="gesture">拖曳或用方向鍵移動，滾輪或雙指縮放。</p>
+          </div>
+          <details class="disclosure extra-adjust">
+            <summary><span data-t="advanced">更多調整</span></summary>
+            <div class="details-body">
+              <p class="hint warn-text" data-t="editNote">辦證請使用未修飾的原照。鏡像與影像加工可能不符規定。</p>
+              <div class="advanced-row">
+                <button type="button" class="tool" id="flip" aria-pressed="false">
+                  <svg class="ui-icon" aria-hidden="true"><use href="#icon-flip"/></svg>
+                  <span data-t="flip">水平翻轉</span>
+                </button>
+                <label class="slider" for="brightness"><span class="slider-top"><span data-t="brightness">亮度</span><output id="brightness-value" for="brightness" aria-live="off"></output></span><input id="brightness" type="range" min="85" max="130" value="100"></label>
+              </div>
+            </div>
+          </details>
+          <button type="button" class="button primary wide icon-button" id="review">
+            <span data-t="review">查看輸出</span>
+            <svg class="ui-icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="card station" id="result" aria-labelledby="result-heading">
+        <div class="card-head">
+          <span class="step-badge" data-step-badge="3" aria-hidden="true">3</span>
+          <h2 id="result-heading" tabindex="-1" data-t="result">預覽與下載</h2>
+          <span class="pill metric">300 DPI</span>
+        </div>
+        <div class="segmented" role="group" data-aria="result">
+          <button type="button" class="icon-button" id="sheet-tab" aria-pressed="true">
+            <svg class="ui-icon" aria-hidden="true"><use href="#icon-sheet"/></svg>
+            <span data-t="sheet">4×6 吋排版</span>
+          </button>
+          <button type="button" class="icon-button" id="single-tab" aria-pressed="false">
+            <svg class="ui-icon" aria-hidden="true"><use href="#icon-single"/></svg>
+            <span data-t="single">單張證件照</span>
+          </button>
+        </div>
+        <figure>
+          <div class="preview"><canvas id="preview" role="img" data-aria="result"></canvas></div>
+          <figcaption class="metric preview-caption" id="summary" aria-live="polite"></figcaption>
+        </figure>
+        <div class="output-notices" aria-live="polite">
+          <p class="notice" id="coverage" hidden><svg class="ui-icon" aria-hidden="true"><use href="#icon-alert"/></svg><span data-t="coverage">裁切框內有未被原圖覆蓋的區域，請調整位置或放大。</span></p>
+          <p class="notice" id="resolution" hidden><svg class="ui-icon" aria-hidden="true"><use href="#icon-alert"/></svg><span data-t="resolution">裁切範圍的原圖像素低於輸出尺寸，成品可能模糊。</span></p>
+        </div>
+        <div id="settings" class="settings">
+          <div class="setting-row" role="group" aria-labelledby="orientation-label"><span id="orientation-label" data-t="orientation">相紙方向</span><select id="orientation" class="visually-hidden" tabindex="-1" aria-hidden="true"><option value="auto" data-t="auto">自動</option><option value="landscape" data-t="landscape">橫式</option><option value="portrait" data-t="portrait">直式</option></select></div>
+          <div class="setting-row" role="group" aria-labelledby="margin-label"><span id="margin-label" data-t="margin">留邊</span><select id="margin" class="visually-hidden" tabindex="-1" aria-hidden="true"><option value="safe" data-t="safe">安全白邊</option><option value="compact" data-t="compact">緊湊排版</option></select></div>
+          <div class="setting-row" role="group" aria-labelledby="cuts-label"><span id="cuts-label" data-t="cuts">剪裁線</span><select id="cuts" class="visually-hidden" tabindex="-1" aria-hidden="true"><option value="marks" data-t="marks">十字準星與細框</option><option value="border" data-t="border">僅細框</option><option value="none" data-t="none">無</option></select></div>
+        </div>
+        <button type="button" class="button primary wide large download icon-button" id="download" disabled>
+          <svg class="ui-icon" aria-hidden="true"><use href="#icon-download"/></svg>
+          <span data-t="download">下載 JPG</span>
+        </button>
+        <p class="hint download-hint" id="download-hint" data-t="needPhoto">請先選擇照片或試用範例，才能下載。</p>
+        <p class="hint" id="download-status" role="status"></p>
+
+        <details class="disclosure" id="self-check">
+          <summary>
+            <svg class="ui-icon" aria-hidden="true"><use href="#icon-list"/></svg>
+            <span data-t="selfCheck">送件前自查</span>
+            <span class="count metric" id="check-count">0/4</span>
+          </summary>
+          <div class="details-body check-list">
+            <p class="hint" data-t="disclaimer">構圖與尺寸僅供核對，是否受理以各機關的申辦規定為準。</p>
+            <label><input type="checkbox"> <span data-t="checkAge">拍攝日期符合這項證件的要求。</span></label>
+            <label><input type="checkbox"> <span data-t="checkPose">正面平視，五官清楚，沒有被遮住。</span></label>
+            <label><input type="checkbox"> <span data-t="checkLight">背景及光線符合規格，沒有明顯陰影或反光。</span></label>
+            <label><input type="checkbox" id="check-original"> <span data-t="checkOriginal">使用未修飾、未做鏡像處理的照片。</span></label>
+          </div>
+        </details>
+        <details class="disclosure print-help">
+          <summary>
+            <svg class="ui-icon" aria-hidden="true"><use href="#icon-print"/></svg>
+            <span data-t="print">如何沖印 4×6 吋相片</span>
+          </summary>
+          <div class="details-body">
+            <p class="hint" data-t="printTip">選一般 4×6 吋相片沖印，使用原尺寸或保留全部影像選項（若有），避免再套用證件照模板。印後用尺核對尺寸，再沿剪裁線裁切。</p>
+            <p class="hint warn-text" data-t="ibonNote">ibon 官方說明指出，其 4×6 雷射列印不適用於護照等證件申辦。辦證請先核對受理機關的相紙規格。</p>
+            <div class="link-list">
+              <a href="https://www.ibon.com.tw/printscan_ie.aspx" target="_blank" rel="noopener noreferrer"><span>7-ELEVEN ibon</span><svg class="ui-icon tiny" aria-hidden="true"><use href="#icon-external"/></svg></a>
+              <a href="https://www.family.com.tw/Marketing/id/Convenience/Photographic" target="_blank" rel="noopener noreferrer"><span>FamilyMart FamiPort</span><svg class="ui-icon tiny" aria-hidden="true"><use href="#icon-external"/></svg></a>
+              <a href="https://www.hiti.com/likoda/photo.aspx?TypeID=25&amp;lang=TW" target="_blank" rel="noopener noreferrer"><span data-t="likoda">HiTi 立可得（全家／萊爾富）</span><svg class="ui-icon tiny" aria-hidden="true"><use href="#icon-external"/></svg></a>
+            </div>
+          </div>
+        </details>
+      </section>
+    </div>
+    <footer class="footer">
+      <nav class="footer-nav" data-aria="moreInfo">
+        <a href="guide.html" data-t="navGuide">證件照規格</a>
+        <a href="faq.html" data-t="navFaq">常見問題</a>
+        <a href="privacy.html" data-t="navPrivacy">隱私權政策</a>
+        <a href="terms.html" data-t="navTerms">使用條款</a>
+      </nav>
+      <p class="hint" data-t="disclaimer">構圖與尺寸僅供核對，是否受理以各機關的申辦規定為準。</p>
+    </footer>
+  </main>
+
+  <nav id="mobile-dock" class="mobile-dock" data-aria="title" hidden>
+    <button type="button" class="dock-tab" id="jump-edit" aria-current="true">
+      <svg class="ui-icon" aria-hidden="true"><use href="#icon-portrait"/></svg>
+      <span data-t="editor">裁切照片</span>
+    </button>
+    <button type="button" class="dock-tab" id="jump-result">
+      <svg class="ui-icon" aria-hidden="true"><use href="#icon-download"/></svg>
+      <span data-t="result">預覽與下載</span>
+    </button>
+  </nav>
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/photo.js"></script>
+  <script defer src="assets/js/sample.js"></script>
+  <script defer src="assets/js/app.js"></script>
+  <script defer src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-title-zh="使用條款｜台灣證件照 DIY" data-title-en="Terms of use | TW ID Photo DIY"
+  data-description-zh="台灣證件照 DIY 的使用條款：服務內容、使用者責任、不保證受理與免責聲明。" data-description-en="Terms of use for TW ID Photo DIY: what the service does, your responsibilities, no guarantee of acceptance, and disclaimers.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="台灣證件照 DIY 的使用條款：服務內容、使用者責任、不保證受理與免責聲明。">
+  <meta name="theme-color" content="#f6f8fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <title>使用條款｜台灣證件照 DIY</title>
+  <script>
+    // Apply saved theme and language before first paint. ?lang=en|zh in the URL wins.
+    try {
+      const root = document.documentElement;
+      const theme = localStorage.getItem("tw-id-photo-theme");
+      if (theme === "light" || theme === "dark") root.dataset.theme = theme;
+      const param = new URLSearchParams(location.search).get("lang");
+      const saved = localStorage.getItem("tw-id-photo-language");
+      const lang = param === "en" || param === "zh" ? param : saved && !saved.startsWith("zh") ? "en" : "zh";
+      root.dataset.pageLang = lang;
+      if (lang === "en") root.lang = "en";
+    } catch { /* Storage can be disabled. */ }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2M4.6 4.6l1.4 1.4m12 12 1.4 1.4M2.5 12h2m15 0h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+      <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+      <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></symbol>
+      <symbol id="icon-alert" viewBox="0 0 24 24"><path d="M10.3 4.2 2.9 17.5A2 2 0 0 0 4.6 20.5h14.8a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0Z"/><path d="M12 9.5v4.5M12 17v.1"/></symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 2.9 8 7 9.5 4.1-1.5 7-5.2 7-9.5V6Z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    </defs>
+  </svg>
+  <header class="top">
+    <div class="wrap top-bar">
+      <a class="brand brand-link" href="index.html">
+        <img class="mark" src="assets/icons/logo.svg" alt="" width="36" height="36">
+        <span class="lang-zh">台灣證件照 DIY</span><span class="lang-en">TW ID Photo DIY</span>
+      </a>
+      <div class="top-actions">
+        <div class="page-lang" id="page-lang" role="group" aria-label="語言 / Language">
+          <button type="button" data-page-lang="zh" lang="zh-Hant" aria-pressed="true">中文</button>
+          <button type="button" data-page-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-circle" id="theme-toggle" aria-label="深色模式" aria-pressed="false">
+          <svg class="ui-icon theme-icon-moon" aria-hidden="true"><use href="#icon-moon"/></svg>
+          <svg class="ui-icon theme-icon-sun" aria-hidden="true"><use href="#icon-sun"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page-hero">
+      <span class="eyebrow"><span class="lang-zh">法律資訊</span><span class="lang-en">Legal</span></span>
+      <h1><span class="lang-zh">使用條款</span><span class="lang-en">Terms of use</span></h1>
+      <p><span class="lang-zh">使用本工具前，請先閱讀以下條款。</span><span class="lang-en">Please read these terms before you use the tool.</span></p>
+      <p class="page-meta"><span class="lang-zh">生效日期：2026 年 12 月 1 日</span><span class="lang-en">Effective date: December 1, 2026</span></p>
+    </div>
+
+    <div class="prose">
+      <p class="callout warn">
+        <svg class="ui-icon" aria-hidden="true"><use href="#icon-alert"/></svg>
+        <span class="lang-zh"><strong>重要：</strong>本工具只協助核對構圖與尺寸，不保證照片會被受理。是否採用由各受理機關決定。</span>
+        <span class="lang-en"><strong>Important:</strong> the tool only helps you check framing and size. It does not guarantee that a photo will be accepted. Each receiving authority makes that decision.</span>
+      </p>
+
+      <section class="card" id="acceptance">
+        <h2><span class="lang-zh">1. 接受條款</span><span class="lang-en">1. Acceptance</span></h2>
+        <p class="lang-zh">「台灣證件照 DIY」（以下稱「本工具」）由 [營運者名稱] 營運。使用本工具即表示你同意本條款。若不同意，請停止使用。</p>
+        <p class="lang-en">TW ID Photo DIY (the "tool") is operated by [Operator name]. By using the tool, you agree to these terms. If you do not agree, stop using it.</p>
+      </section>
+
+      <section class="card" id="service">
+        <h2><span class="lang-zh">2. 服務內容</span><span class="lang-en">2. The service</span></h2>
+        <p class="lang-zh">本工具免費提供，在瀏覽器中裁切照片、顯示各證件的規格參考線，並輸出單張 JPG 或 4×6 吋沖印排版。照片處理方式見<a href="privacy.html">隱私權政策</a>。</p>
+        <p class="lang-en">The tool is free. It crops photos in your browser, shows guides for each document's requirements, and exports a single JPG or a 4×6-inch print sheet. See the <a href="privacy.html">privacy policy</a> for how photos are handled.</p>
+      </section>
+
+      <section class="card" id="no-guarantee">
+        <h2><span class="lang-zh">3. 不保證受理</span><span class="lang-en">3. No guarantee of acceptance</span></h2>
+        <ul class="lang-zh">
+          <li>規格與參考線整理自各機關的公開資訊，機關可能隨時變更規定。</li>
+          <li>背景、光線、表情、眼鏡等項目只能由你自行判斷，本工具不做自動審查。</li>
+          <li>送件前請自行核對受理機關的最新規定。照片是否受理，由受理機關決定。</li>
+        </ul>
+        <ul class="lang-en">
+          <li>Requirements and guides are compiled from public information, and authorities may change their rules at any time.</li>
+          <li>Background, lighting, expression, glasses, and similar points can only be judged by you. The tool does not review them automatically.</li>
+          <li>Check the receiving authority's current rules before you submit. The authority decides whether to accept a photo.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="responsibilities">
+        <h2><span class="lang-zh">4. 使用者責任</span><span class="lang-en">4. Your responsibilities</span></h2>
+        <ul class="lang-zh">
+          <li>只處理你本人的照片，或已取得當事人（未成年人則為其法定代理人）同意的照片。</li>
+          <li>依受理機關規定使用未經修飾的原始照片。</li>
+          <li>不得將本工具用於偽造或變造證件、冒用他人身分，或其他違法用途。</li>
+        </ul>
+        <ul class="lang-en">
+          <li>Only process photos of yourself, or photos you have permission to use from the person shown (or, for a minor, their legal guardian).</li>
+          <li>Use an unretouched original photo, as the receiving authority requires.</li>
+          <li>Do not use the tool to forge or alter identity documents, impersonate anyone, or for any other unlawful purpose.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="photo-rights">
+        <h2><span class="lang-zh">5. 照片的權利</span><span class="lang-en">5. Rights to your photos</span></h2>
+        <p class="lang-zh">你處理的照片，其權利屬於原權利人。本工具不會取得照片的任何權利，也不會接觸或保存你的照片。</p>
+        <p class="lang-en">Rights to the photos you process stay with their owners. The tool acquires no rights to your photos and never receives or stores them.</p>
+      </section>
+
+      <section class="card" id="ip">
+        <h2><span class="lang-zh">6. 智慧財產權</span><span class="lang-en">6. Intellectual property</span></h2>
+        <p class="lang-zh">本工具的介面、程式碼與標誌，權利屬於營運者。本工具尚未採用開源授權，採用前保留所有權利。內建範例人像為 AI 生成的虛構人物，僅供練習裁切使用。</p>
+        <p class="lang-en">The tool's interface, code, and logo belong to the operator. The tool has not adopted an open-source license yet, and all rights are reserved until it does. The built-in sample portrait shows an AI-generated, fictional person and is for cropping practice only.</p>
+      </section>
+
+      <section class="card" id="disclaimer">
+        <h2><span class="lang-zh">7. 免責聲明</span><span class="lang-en">7. Disclaimer and limitation of liability</span></h2>
+        <p class="lang-zh">本工具依「現況」提供，不擔保沒有錯誤、不中斷或符合特定用途。在法律允許的範圍內，營運者對於因使用或無法使用本工具所生的損害，包括照片遭退件、重新拍攝或沖印的費用，不負賠償責任。</p>
+        <p class="lang-en">The tool is provided "as is", without any warranty that it is error-free, uninterrupted, or fit for a particular purpose. To the extent permitted by law, the operator is not liable for any loss arising from use of, or inability to use, the tool, including rejected photos and the cost of retaking or reprinting them.</p>
+      </section>
+
+      <section class="card" id="external">
+        <h2><span class="lang-zh">8. 外部連結</span><span class="lang-en">8. External links</span></h2>
+        <p class="lang-zh">本工具連結的外部網站由第三方營運，其內容與服務不在本工具的責任範圍內。</p>
+        <p class="lang-en">External sites linked from the tool are run by third parties. The tool is not responsible for their content or services.</p>
+      </section>
+
+      <section class="card" id="changes">
+        <h2><span class="lang-zh">9. 條款修改</span><span class="lang-en">9. Changes to these terms</span></h2>
+        <p class="lang-zh">營運者得修改本條款，修改後會更新本頁與生效日期。修改後繼續使用，即表示同意修改後的條款。</p>
+        <p class="lang-en">The operator may change these terms and will update this page and the effective date when it does. Continuing to use the tool after a change means you accept the updated terms.</p>
+      </section>
+
+      <section class="card" id="law">
+        <h2><span class="lang-zh">10. 準據法</span><span class="lang-en">10. Governing law</span></h2>
+        <p class="lang-zh">本條款以 [準據法] 為準據法，並以 [管轄法院] 為第一審管轄法院。</p>
+        <p class="lang-en">These terms are governed by [Governing law], and [Court of jurisdiction] has jurisdiction in the first instance.</p>
+      </section>
+
+      <section class="card" id="contact">
+        <h2><span class="lang-zh">11. 聯絡我們</span><span class="lang-en">11. Contact</span></h2>
+        <p class="lang-zh">對本條款有任何問題，請來信 [聯絡信箱]。</p>
+        <p class="lang-en">If you have questions about these terms, email [Contact email].</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <nav class="footer-nav" aria-label="更多資訊 / More information">
+        <a href="index.html"><span class="lang-zh">開啟工具</span><span class="lang-en">Open the tool</span></a>
+        <a href="guide.html"><span class="lang-zh">證件照規格</span><span class="lang-en">Photo requirements</span></a>
+        <a href="faq.html"><span class="lang-zh">常見問題</span><span class="lang-en">FAQ</span></a>
+        <a href="privacy.html"><span class="lang-zh">隱私權政策</span><span class="lang-en">Privacy policy</span></a>
+        <a href="terms.html" aria-current="page"><span class="lang-zh">使用條款</span><span class="lang-en">Terms of use</span></a>
+    </nav>
+    <p class="hint"><span class="lang-zh">構圖與尺寸僅供核對，是否受理以各機關的申辦規定為準。</span><span class="lang-en">Use the guides to check framing and size. Each receiving authority decides whether to accept a photo.</span></p>
+  </footer>
+  <script defer src="assets/js/site.js"></script>
+</body>
+</html>
