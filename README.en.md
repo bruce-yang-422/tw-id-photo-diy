@@ -6,16 +6,16 @@
 
 Crop ID photos and lay out 4×6-inch prints in your browser. Your photo never leaves your device.
 
-[![Dependencies: 0](https://img.shields.io/badge/dependencies-0-0e7c7a)](#installation)
-[![Works offline](https://img.shields.io/badge/offline-ready-0e7c7a)](#installation)
+[![Live demo](https://img.shields.io/badge/demo-idphoto.stack--base.com-0e7c7a)](https://idphoto.stack-base.com/)
 [![Photos stay on device](https://img.shields.io/badge/privacy-on--device-0e7c7a)](#tw-id-photo-diy)
+[![Works offline](https://img.shields.io/badge/offline-ready-0e7c7a)](#installation)
 [![8 languages](https://img.shields.io/badge/i18n-8_languages-0f2a44)](#other-features)
-[![HTML, CSS and JavaScript](https://img.shields.io/badge/stack-HTML_%7C_CSS_%7C_JavaScript-0f2a44)](#project-structure)
-[![License: not chosen yet](https://img.shields.io/badge/license-not_chosen_yet-lightgrey)](#license)
+[![Last commit](https://img.shields.io/github/last-commit/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](https://github.com/bruce-yang-422/tw-id-photo-diy/commits/main)
+[![Open issues](https://img.shields.io/github/issues/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](https://github.com/bruce-yang-422/tw-id-photo-diy/issues)
 
 [繁體中文](README.md) · **English**
 
-[Installation](#installation) · [Usage](#usage) · [Photo requirements](docs/photo-requirements.md) · [Product requirements](docs/product-requirements.md)
+[Live demo](https://idphoto.stack-base.com/) · [Installation](#installation) · [Usage](#usage) · [Photo requirements](docs/photo-requirements.md) · [Report a bug](https://github.com/bruce-yang-422/tw-id-photo-diy/issues)
 
 </div>
 
@@ -30,7 +30,7 @@ There is nothing to install and no build step.
 1. Download the project as a ZIP and extract it, or clone the repository:
 
    ```sh
-   git clone <repository-url>
+   git clone https://github.com/bruce-yang-422/tw-id-photo-diy.git
    ```
 
 2. Keep the folder structure intact, and the tool works offline from then on.
@@ -39,7 +39,7 @@ There is nothing to install and no build step.
 
 ## Usage
 
-Open [index.html](index.html) in your browser.
+To use it online, open <https://idphoto.stack-base.com/>. To use it offline, open [index.html](index.html) in your browser.
 
 To open it from a local URL instead, for example to test on your phone against your computer, run this in the project folder:
 
@@ -102,6 +102,7 @@ tw-id-photo-diy/
 ├── faq.html                      # Frequently asked questions
 ├── privacy.html                  # Privacy policy
 ├── terms.html                    # Terms of use
+├── CNAME                         # GitHub Pages custom domain (idphoto.stack-base.com)
 ├── README.md                     # Documentation (Traditional Chinese)
 ├── README.en.md                  # Documentation (English)
 ├── assets/
@@ -133,7 +134,7 @@ The built-in sample portrait ([docs/reference/sample-portrait.png](docs/referenc
 
 ## Contributing and contact
 
-Report problems or suggest ideas through an issue in the repository. Pull requests are welcome.
+Report problems or suggest ideas in [Issues](https://github.com/bruce-yang-422/tw-id-photo-diy/issues). Pull requests are welcome.
 
 **When you report a problem**, include your browser, interface language, document type, and steps to reproduce it, and reproduce it with the built-in sample. Do not attach a personal ID photo.
 

@@ -133,5 +133,5 @@
 - **PWA**：加入 `manifest.json` 與 Service Worker，讓手機可以「加入主畫面」後像 App 一樣開啟。
 - **多規格混排**：在同一張 4×6 吋相紙上混排不同規格，例如 2 吋與 1 吋，一次備齊多種證件照。
 - **本地人臉偵測輔助對齊**：評估在瀏覽器內執行的輕量人臉關鍵點模型，自動把頭頂與下巴對到參考線。模型須能離線快取，且照片不得離開裝置。
-- **部署**：以 GitHub Pages 或 Cloudflare Pages 提供線上版本。
+- **部署**：以 GitHub Pages 提供線上版本，自訂網域為 idphoto.stack-base.com（CNAME 已設定，需完成 DNS 與 Pages 設定）。
 - **授權**：選定開源授權並加入 LICENSE 檔。

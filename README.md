@@ -6,16 +6,16 @@
 
 在瀏覽器裁切證件照與 4×6 吋沖印排版，照片不離開你的裝置。
 
-[![Dependencies: 0](https://img.shields.io/badge/dependencies-0-0e7c7a)](#安裝)
-[![Works offline](https://img.shields.io/badge/offline-ready-0e7c7a)](#安裝)
+[![Live demo](https://img.shields.io/badge/demo-idphoto.stack--base.com-0e7c7a)](https://idphoto.stack-base.com/)
 [![Photos stay on device](https://img.shields.io/badge/privacy-on--device-0e7c7a)](#台灣證件照-diy)
+[![Works offline](https://img.shields.io/badge/offline-ready-0e7c7a)](#安裝)
 [![8 languages](https://img.shields.io/badge/i18n-8_languages-0f2a44)](#其他功能)
-[![HTML, CSS and JavaScript](https://img.shields.io/badge/stack-HTML_%7C_CSS_%7C_JavaScript-0f2a44)](#專案結構)
-[![License: not chosen yet](https://img.shields.io/badge/license-not_chosen_yet-lightgrey)](#授權)
+[![Last commit](https://img.shields.io/github/last-commit/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](https://github.com/bruce-yang-422/tw-id-photo-diy/commits/main)
+[![Open issues](https://img.shields.io/github/issues/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](https://github.com/bruce-yang-422/tw-id-photo-diy/issues)
 
 **繁體中文** · [English](README.en.md)
 
-[安裝](#安裝) · [使用方式](#使用方式) · [規格與來源](docs/photo-requirements.md) · [產品需求](docs/product-requirements.md)
+[線上試用](https://idphoto.stack-base.com/) · [安裝](#安裝) · [使用方式](#使用方式) · [規格與來源](docs/photo-requirements.md) · [回報問題](https://github.com/bruce-yang-422/tw-id-photo-diy/issues)
 
 </div>
 
@@ -30,7 +30,7 @@
 1. 下載整個專案的 ZIP 並解壓縮，或複製儲存庫：
 
    ```sh
-   git clone <儲存庫網址>
+   git clone https://github.com/bruce-yang-422/tw-id-photo-diy.git
    ```
 
 2. 保留完整資料夾結構，之後即可離線使用。
@@ -39,7 +39,7 @@
 
 ## 使用方式
 
-直接用瀏覽器開啟 [index.html](index.html) 即可。
+線上使用請開啟 <https://idphoto.stack-base.com/>。離線使用時，直接用瀏覽器開啟 [index.html](index.html) 即可。
 
 如果想用本機網址開啟（例如用手機連到電腦測試），可以在專案資料夾執行：
 
@@ -102,6 +102,7 @@ tw-id-photo-diy/
 ├── faq.html                      # 常見問題
 ├── privacy.html                  # 隱私權政策
 ├── terms.html                    # 使用條款
+├── CNAME                         # GitHub Pages 自訂網域（idphoto.stack-base.com）
 ├── README.md                     # 說明文件（繁體中文）
 ├── README.en.md                  # 說明文件（English）
 ├── assets/
@@ -133,7 +134,7 @@ tw-id-photo-diy/
 
 ## 參與與聯絡
 
-歡迎透過儲存庫的 Issue 回報問題或提出建議，也歡迎提交 Pull Request。
+歡迎透過 [Issues](https://github.com/bruce-yang-422/tw-id-photo-diy/issues) 回報問題或提出建議，也歡迎提交 Pull Request。
 
 **回報問題時**，請附上瀏覽器、介面語言、證件類型與重現步驟，並用內建範例重現。請不要附上個人證件照。
 
