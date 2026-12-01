@@ -11,7 +11,7 @@
 [![Works offline](https://img.shields.io/badge/offline-ready-0e7c7a)](#安裝)
 [![8 languages](https://img.shields.io/badge/i18n-8_languages-0f2a44)](#其他功能)
 [![Last commit](https://img.shields.io/github/last-commit/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](https://github.com/bruce-yang-422/tw-id-photo-diy/commits/main)
-[![Open issues](https://img.shields.io/github/issues/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](https://github.com/bruce-yang-422/tw-id-photo-diy/issues)
+[![License: MIT](https://img.shields.io/github/license/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](LICENSE)
 
 **繁體中文** · [English](README.en.md)
 
@@ -103,6 +103,7 @@ tw-id-photo-diy/
 ├── privacy.html                  # 隱私權政策
 ├── terms.html                    # 使用條款
 ├── CNAME                         # GitHub Pages 自訂網域（idphoto.stack-base.com）
+├── LICENSE                       # MIT 授權條款
 ├── README.md                     # 說明文件（繁體中文）
 ├── README.en.md                  # 說明文件（English）
 ├── assets/
@@ -128,7 +129,7 @@ tw-id-photo-diy/
 
 ## 授權
 
-本專案目前尚未選定開源授權，在加入 LICENSE 檔案前保留所有權利。
+本專案以 [MIT 授權條款](LICENSE)釋出。你可以自由使用、修改與散布，惟須保留版權與授權聲明。
 
 內建範例人像（[docs/reference/sample-portrait.png](docs/reference/sample-portrait.png)）為 AI 生成的虛構人物，不涉及真人肖像權。
 

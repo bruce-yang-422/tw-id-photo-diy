@@ -11,7 +11,7 @@ Crop ID photos and lay out 4×6-inch prints in your browser. Your photo never le
 [![Works offline](https://img.shields.io/badge/offline-ready-0e7c7a)](#installation)
 [![8 languages](https://img.shields.io/badge/i18n-8_languages-0f2a44)](#other-features)
 [![Last commit](https://img.shields.io/github/last-commit/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](https://github.com/bruce-yang-422/tw-id-photo-diy/commits/main)
-[![Open issues](https://img.shields.io/github/issues/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](https://github.com/bruce-yang-422/tw-id-photo-diy/issues)
+[![License: MIT](https://img.shields.io/github/license/bruce-yang-422/tw-id-photo-diy?color=0f2a44)](LICENSE)
 
 [繁體中文](README.md) · **English**
 
@@ -103,6 +103,7 @@ tw-id-photo-diy/
 ├── privacy.html                  # Privacy policy
 ├── terms.html                    # Terms of use
 ├── CNAME                         # GitHub Pages custom domain (idphoto.stack-base.com)
+├── LICENSE                       # MIT License
 ├── README.md                     # Documentation (Traditional Chinese)
 ├── README.en.md                  # Documentation (English)
 ├── assets/
@@ -128,7 +129,7 @@ tw-id-photo-diy/
 
 ## License
 
-This project has not chosen an open-source license yet. All rights are reserved until a LICENSE file is added.
+This project is released under the [MIT License](LICENSE). You may use, modify, and distribute it freely, provided the copyright and license notice are kept.
 
 The built-in sample portrait ([docs/reference/sample-portrait.png](docs/reference/sample-portrait.png)) shows an AI-generated, fictional person, so no real person's portrait rights apply.
 
