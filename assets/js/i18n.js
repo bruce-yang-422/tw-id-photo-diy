@@ -5,6 +5,7 @@ const languageCodes = ["zh-Hant", "en", "id", "vi", "th", "ja", "ko", "zh-Hans"]
 const translations = {
   brand: "台灣證件照 DIY|TW ID Photo DIY|Pasfoto Taiwan DIY|Ảnh thẻ Đài Loan DIY|ทำรูปติดบัตรไต้หวัน|台湾証明写真 DIY|대만 증명사진 DIY|台湾证件照 DIY",
   theme: "深色模式|Dark mode|Mode gelap|Chế độ tối|โหมดมืด|ダークモード|다크 모드|深色模式",
+  seoTitle: "線上裁切護照、身分證照片與 4×6 吋排版|Crop passport and ID photos online with 4×6 print layouts|Potong pasfoto paspor dan KTP online dengan tata letak cetak 4×6|Cắt ảnh hộ chiếu, căn cước trực tuyến và dàn trang in 4×6|ครอปรูปพาสปอร์ตและบัตรประชาชนออนไลน์ พร้อมจัดหน้าพิมพ์ 4×6|パスポート・身分証写真をオンラインで切り抜き、4×6 印刷レイアウト|여권·신분증 사진 온라인 자르기와 4×6 인화 배치|在线裁剪护照、身份证照片与 4×6 英寸排版",
   language: "語言|Language|Bahasa|Ngôn ngữ|ภาษา|言語|언어|语言",
   sourceFile: "原圖|Original photo|Foto asli|Ảnh gốc|รูปต้นฉบับ|元の写真|원본 사진|原图",
   selfCheck: "送件前自查|Check before submitting|Periksa sebelum mengajukan|Tự kiểm tra trước khi nộp|ตรวจสอบก่อนยื่น|提出前のセルフチェック|제출 전 확인|提交前自查",

@@ -92,7 +92,9 @@ function updateLanguage(code) {
   for (const button of languageOptions) {
     button.setAttribute("aria-pressed", button.dataset.lang === code);
   }
-  document.title = translate("brand");
+  // Brand plus a keyword-rich tagline, so search engines that run scripts index a descriptive title.
+  const separator = /^(zh|ja)/.test(code) ? "｜" : " | ";
+  document.title = translate("brand") + separator + translate("seoTitle");
   document.querySelector('meta[name="description"]').content = translate("intro");
   document.querySelectorAll("[data-t]").forEach(el => { el.textContent = translate(el.dataset.t); });
   document.querySelectorAll("[data-aria]").forEach(el => { el.setAttribute("aria-label", translate(el.dataset.aria)); });
@@ -531,7 +533,9 @@ downloadButton.addEventListener("click", async () => {
 
 let savedLanguage;
 try { savedLanguage = localStorage.getItem("tw-id-photo-language"); } catch { /* Storage can be disabled. */ }
-updateLanguage(languageCodes.includes(savedLanguage) ? savedLanguage : "zh-Hant");
+// ?lang=en (or any supported code) gives each language its own indexable URL; it wins over the saved choice.
+const requestedLanguage = new URLSearchParams(location.search).get("lang");
+updateLanguage([requestedLanguage, savedLanguage].find(code => languageCodes.includes(code)) || "zh-Hant");
 new ResizeObserver(requestRender).observe(stage);
 
 // Pin the preview beside the editor only if it fits below the header; otherwise the

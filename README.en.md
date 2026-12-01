@@ -104,6 +104,8 @@ tw-id-photo-diy/
 ├── terms.html                    # Terms of use
 ├── CNAME                         # GitHub Pages custom domain (idphoto.stack-base.com)
 ├── LICENSE                       # MIT License
+├── robots.txt                    # Crawler rules
+├── sitemap.xml                   # Sitemap, including language URLs
 ├── README.md                     # Documentation (Traditional Chinese)
 ├── README.en.md                  # Documentation (English)
 ├── assets/
@@ -112,6 +114,9 @@ tw-id-photo-diy/
 │   │   └── pages.css             # Layout for content pages (guide, FAQ, policies)
 │   ├── icons/
 │   │   └── logo.svg              # Site logo, also used as the favicon
+│   ├── images/
+│   │   ├── og-image.svg          # Social preview image source
+│   │   └── og-image.jpg          # Social preview image (1200 × 630)
 │   └── js/
 │       ├── app.js                # Interface behavior, step progress, gestures, and downloads
 │       ├── i18n.js               # Interface text in 8 languages

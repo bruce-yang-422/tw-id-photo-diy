@@ -115,6 +115,7 @@
 - **離線**：不依賴外部 CDN、字型或 API。保留完整資料夾即可離線使用，範例人像也內嵌在程式中。
 - **零依賴**：原生 HTML、CSS 與 JavaScript，不需要套件或建置流程。
 - **授權**：以 [MIT 授權條款](../LICENSE)釋出。
+- **SEO**：每頁有 canonical、hreflang、Open Graph 與 Twitter Card，分享圖為 1200 × 630 的 `assets/images/og-image.jpg`（原始檔為同名 SVG）。工具頁使用 WebApplication、規格指南使用 Article、常見問題使用 FAQPage 結構化資料。工具頁支援 `?lang=` 參數，8 種語言各有可索引網址，並列於 `sitemap.xml`。
 - **相容性**：支援近期版本的 Chrome、Edge、Safari、Firefox，包含 iOS 與 Android 手機。
 
 ## 介面參考研究

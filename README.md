@@ -104,6 +104,8 @@ tw-id-photo-diy/
 ├── terms.html                    # 使用條款
 ├── CNAME                         # GitHub Pages 自訂網域（idphoto.stack-base.com）
 ├── LICENSE                       # MIT 授權條款
+├── robots.txt                    # 搜尋引擎爬取規則
+├── sitemap.xml                   # 網站地圖（含各語言網址）
 ├── README.md                     # 說明文件（繁體中文）
 ├── README.en.md                  # 說明文件（English）
 ├── assets/
@@ -112,6 +114,9 @@ tw-id-photo-diy/
 │   │   └── pages.css             # 說明頁面的排版（規格指南、FAQ、政策）
 │   ├── icons/
 │   │   └── logo.svg              # 網站標誌，同時作為瀏覽器分頁圖示
+│   ├── images/
+│   │   ├── og-image.svg          # 社群分享圖原始檔
+│   │   └── og-image.jpg          # 社群分享圖（1200 × 630）
 │   └── js/
 │       ├── app.js                # 介面互動、步驟進度、手勢與下載
 │       ├── i18n.js               # 8 種語言的介面文字
