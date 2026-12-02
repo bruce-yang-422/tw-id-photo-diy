@@ -65,6 +65,7 @@ const translations = {
   navFaq: "常見問題|FAQ|Tanya jawab|Câu hỏi thường gặp|คำถามที่พบบ่อย|よくある質問|자주 묻는 질문|常见问题",
   navPrivacy: "隱私權政策|Privacy policy|Kebijakan privasi|Chính sách quyền riêng tư|นโยบายความเป็นส่วนตัว|プライバシーポリシー|개인정보 처리방침|隐私政策",
   navTerms: "使用條款|Terms of use|Ketentuan penggunaan|Điều khoản sử dụng|ข้อกำหนดการใช้งาน|利用規約|이용 약관|使用条款",
+  updated: "更新於|Updated|Diperbarui|Cập nhật|อัปเดต|更新日|업데이트|更新于",
   moreInfo: "更多資訊|More information|Informasi lainnya|Thêm thông tin|ข้อมูลเพิ่มเติม|詳細情報|더 알아보기|更多信息",
   disclaimer: "構圖與尺寸僅供核對，是否受理以各機關的申辦規定為準。|Use the guides to check framing and size. The issuing authority determines acceptance.|Gunakan panduan untuk memeriksa posisi dan ukuran. Keputusan penerimaan ada pada instansi penerbit.|Dùng đường hướng dẫn để kiểm tra bố cục và kích thước. Cơ quan tiếp nhận quyết định ảnh có hợp lệ hay không.|ใช้เส้นช่วยตรวจสอบการจัดภาพและขนาด หน่วยงานผู้ออกเอกสารเป็นผู้พิจารณารับรูป|ガイドは構図と寸法の確認用です。受理の可否は各申請先が判断します。|안내선으로 구도와 크기를 확인하세요. 접수 여부는 발급 기관의 기준에 따릅니다.|辅助线用于核对构图与尺寸，是否受理以各机构的办理规定为准。",
   loading: "正在讀取照片…|Opening photo…|Membuka foto…|Đang mở ảnh…|กำลังเปิดรูป…|写真を読み込み中…|사진을 여는 중…|正在读取照片…",

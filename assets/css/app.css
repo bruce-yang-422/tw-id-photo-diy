@@ -873,6 +873,7 @@ input[type="range"]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 4px colo
 .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.25rem; }
 .footer-nav a { display: inline-flex; align-items: center; min-block-size: 2.75rem; color: var(--muted); font-size: .875rem; font-weight: 600; text-decoration: none; }
 .footer-nav a:hover, .footer-nav a[aria-current="page"] { color: var(--accent); }
+.footer-legal { font-size: .75rem; }
 .footer-legal a { color: var(--muted); }
 .footer-legal a:hover { color: var(--accent); }
 
