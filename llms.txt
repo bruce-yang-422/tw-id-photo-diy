@@ -1,0 +1,33 @@
+# 台灣證件照 DIY (TW ID Photo DIY)
+
+> 免費、開源（MIT）的線上證件照裁切工具：在瀏覽器內把自己拍的照片裁成台灣護照、國民身分證、健保卡、台胞證、駕照與美國簽證規格，依頭頂與下顎參考線對齊，下載 300 DPI 單張 JPG 或 4×6 吋沖印排版。照片只在使用者裝置上處理，不上傳伺服器。
+>
+> A free, open-source (MIT) browser tool that crops your own photo to Taiwan passport, national ID card, NHI card, Taiwan Compatriot Permit, driver's license, and U.S. visa specs, with crown and chin guides, and exports a 300 DPI single JPG or a printable 4×6-inch sheet. Photos are processed on the device and never uploaded.
+
+Key facts (verified against official sources on 2026-12-01; rules may change, the receiving authority decides acceptance):
+
+- Taiwan passport (晶片護照): 3.5 × 4.5 cm, head (crown to chin) 3.2–3.6 cm, white background, taken within 6 months, no retouching/AI/mirroring. Source: Bureau of Consular Affairs, https://www.boca.gov.tw/cp-16-4123-c2932-1.html
+- Taiwan national ID card (國民身分證): 3.5 × 4.5 cm, head 3.2–3.6 cm, taken within 6 months (first card) or 2 years (replacement); digital file JPG ≤ 5 MB, ≥ 413 × 531 px. Source: https://www.ris.gov.tw/documents/html/5/3/187.html
+- NHI card (健保卡): 2-inch color headshot, face about 70%–80% of the photo, taken within 2 years. Source: https://www.nhi.gov.tw/ch/cp-5014-bd5f2-2683-1.html
+- Taiwan Compatriot Permit (台胞證): no official cm size; common agency standard is 2-inch, white background, head 3.2–3.6 cm, within 1 year.
+- Driver's license (駕照): 1-inch (this tool uses 2.8 × 3.5 cm), taken within 2 years, 2 identical photos. Source: https://tpcmv.thb.gov.tw/cp.aspx?n=9424
+- U.S. visa: 2 × 2 in, head 1–1⅜ in (50%–69% of photo height), no glasses since 2016-11-01; digital 600–1200 px square. Source: https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/photo-composition-template.html
+- Photos per 4×6-inch sheet: 35 × 45 mm → 6 (safe margins) or 8 (compact); 28 × 35 mm → 9 or 12; 42 × 47 mm → 4 or 6; 2 × 2 in → 2.
+- Output: single JPG at 300 DPI (35 × 45 mm = 413 × 531 px, under 5 MB); U.S. visa 600 × 600 px.
+- Printing: choose standard 4×6-inch photo printing at a convenience store or photo lab with actual-size / full-image on; do not apply the kiosk's ID-photo template. ibon states its 4×6 laser prints are not suitable for passport applications.
+- No background removal, beauty filters, or AI edits by design, because official rules forbid altered photos.
+- Interface languages: Traditional Chinese, English, Indonesian, Vietnamese, Thai, Japanese, Korean, Simplified Chinese. Works offline after download.
+
+## Pages
+
+- [Tool / 證件照裁切工具](https://idphoto.stack-base.com/): crop, align, and download ID photos; `?lang=en|id|vi|th|ja|ko|zh-Hans` selects the language
+- [ID photo requirements guide / 證件照規格指南](https://idphoto.stack-base.com/guide.html): sizes, head height, photo age, rejection reasons, digital vs. print, 4×6 printing, with official sources
+- [FAQ / 常見問題](https://idphoto.stack-base.com/faq.html): privacy, alignment, photos per sheet, convenience-store printing, acceptance
+
+## Optional
+
+- [Full text for LLMs](https://idphoto.stack-base.com/llms-full.txt): all requirements and FAQ answers in one Markdown file
+- [Privacy policy / 隱私權政策](https://idphoto.stack-base.com/privacy.html)
+- [Terms of use / 使用條款](https://idphoto.stack-base.com/terms.html)
+- [Source code (GitHub, MIT)](https://github.com/bruce-yang-422/tw-id-photo-diy)
+- [Report a mistake or outdated requirement / 回報錯誤或過時規格](https://github.com/bruce-yang-422/tw-id-photo-diy/issues)

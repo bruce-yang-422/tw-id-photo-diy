@@ -37,44 +37,148 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "台灣證件照 DIY",
-    "alternateName": "TW ID Photo DIY",
-    "url": "https://idphoto.stack-base.com/",
-    "description": "免費線上證件照工具：在瀏覽器裁切台灣護照、身分證、健保卡、駕照與美國簽證照片，依參考線對齊頭頂與下顎，下載單張 JPG 或 300 DPI 的 4×6 吋沖印排版。照片不上傳。",
-    "image": "https://idphoto.stack-base.com/assets/images/og-image.jpg",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "Any",
-    "browserRequirements": "Requires JavaScript and HTML5 Canvas",
-    "inLanguage": [
-      "zh-Hant",
-      "en",
-      "id",
-      "vi",
-      "th",
-      "ja",
-      "ko",
-      "zh-Hans"
-    ],
-    "isAccessibleForFree": true,
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "TWD"
-    },
-    "featureList": [
-      "台灣護照、國民身分證、健保卡、台胞證、駕照、美國簽證與 2 吋半身照規格",
-      "頭頂與下顎對齊參考線與尺寸標尺",
-      "300 DPI 單張 JPG 與 4×6 吋沖印排版",
-      "照片只在裝置上處理，不上傳",
-      "8 種介面語言、深淺色模式"
-    ],
-    "license": "https://github.com/bruce-yang-422/tw-id-photo-diy/blob/main/LICENSE",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Stack Base",
-      "url": "https://stack-base.com/"
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://idphoto.stack-base.com/#website",
+        "url": "https://idphoto.stack-base.com/",
+        "name": "台灣證件照 DIY",
+        "alternateName": "TW ID Photo DIY",
+        "inLanguage": [
+          "zh-Hant",
+          "en",
+          "id",
+          "vi",
+          "th",
+          "ja",
+          "ko",
+          "zh-Hans"
+        ],
+        "publisher": {
+          "@id": "https://stack-base.com/#org"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://stack-base.com/#org",
+        "name": "Stack Base",
+        "url": "https://stack-base.com/",
+        "logo": "https://idphoto.stack-base.com/assets/icons/logo.svg",
+        "sameAs": [
+          "https://github.com/bruce-yang-422/tw-id-photo-diy"
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "name": "台灣證件照 DIY",
+        "alternateName": "TW ID Photo DIY",
+        "url": "https://idphoto.stack-base.com/",
+        "description": "免費線上證件照工具：在瀏覽器裁切台灣護照、身分證、健保卡、駕照與美國簽證照片，依參考線對齊頭頂與下顎，下載單張 JPG 或 300 DPI 的 4×6 吋沖印排版。照片不上傳。",
+        "image": "https://idphoto.stack-base.com/assets/images/og-image.jpg",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+        "inLanguage": [
+          "zh-Hant",
+          "en",
+          "id",
+          "vi",
+          "th",
+          "ja",
+          "ko",
+          "zh-Hans"
+        ],
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TWD"
+        },
+        "featureList": [
+          "台灣護照、國民身分證、健保卡、台胞證、駕照、美國簽證與 2 吋半身照規格",
+          "頭頂與下顎對齊參考線與尺寸標尺",
+          "300 DPI 單張 JPG 與 4×6 吋沖印排版",
+          "照片只在裝置上處理，不上傳",
+          "8 種介面語言、深淺色模式",
+          "不提供去背、美肌或 AI 修圖，以符合官方禁止後製的規定"
+        ],
+        "license": "https://github.com/bruce-yang-422/tw-id-photo-diy/blob/main/LICENSE",
+        "@id": "https://idphoto.stack-base.com/#app",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-02",
+        "screenshot": "https://raw.githubusercontent.com/bruce-yang-422/tw-id-photo-diy/main/docs/images/screenshot.jpg",
+        "softwareHelp": {
+          "@type": "CreativeWork",
+          "url": "https://idphoto.stack-base.com/guide.html"
+        },
+        "publisher": {
+          "@id": "https://stack-base.com/#org"
+        },
+        "isPartOf": {
+          "@id": "https://idphoto.stack-base.com/#website"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://idphoto.stack-base.com/#howto",
+        "name": "如何自己製作台灣護照、身分證證件照並用 4×6 吋相紙沖印",
+        "description": "用自己拍的照片，在瀏覽器裁切成 35 × 45 mm 等官方尺寸，下載 300 DPI 的 4×6 吋排版後到超商或沖印店列印。",
+        "inLanguage": "zh-Hant-TW",
+        "totalTime": "PT10M",
+        "estimatedCost": {
+          "@type": "MonetaryAmount",
+          "currency": "TWD",
+          "value": "0"
+        },
+        "tool": [
+          {
+            "@type": "HowToTool",
+            "name": "手機或相機"
+          },
+          {
+            "@type": "HowToTool",
+            "name": "白色或淺素色牆面"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "拍照",
+            "text": "面向窗戶站在白色牆前，請別人在至少 1.2 公尺外正面拍攝，不使用廣角、濾鏡或美肌。",
+            "url": "https://idphoto.stack-base.com/guide.html#shooting"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "選擇證件規格",
+            "text": "在工具中選擇護照、身分證、健保卡、台胞證、駕照或美國簽證。",
+            "url": "https://idphoto.stack-base.com/#setup"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "對齊參考線",
+            "text": "讓頭頂（含頭髮）對齊頭頂線，下巴落在藍色區間內；護照與身分證頭頂至下顎為 32–36 mm。",
+            "url": "https://idphoto.stack-base.com/#crop-station"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "下載",
+            "text": "下載 300 DPI 單張 JPG（413 × 531 px）供線上申辦，或 4×6 吋排版（35 × 45 mm 可排 6 或 8 張）。",
+            "url": "https://idphoto.stack-base.com/#result"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 5,
+            "name": "沖印與裁切",
+            "text": "在超商或沖印店選一般 4×6 吋相片沖印並開啟原尺寸，不套用證件照模板；印好後用尺核對再沿剪裁線裁切。",
+            "url": "https://idphoto.stack-base.com/guide.html#printing"
+          }
+        ]
+      }
+    ]
   }
   </script>
   <script>
@@ -421,6 +525,33 @@
         </details>
       </section>
     </div>
+    <section class="card about" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading"><span class="lang-zh">關於台灣證件照 DIY</span><span class="lang-en">About TW ID Photo DIY</span></h2>
+      <p class="lang-zh">台灣證件照 DIY 是免費、開源（MIT 授權）的線上證件照裁切工具。用手機或相機自己拍照後，在瀏覽器裡依官方尺寸對齊頭頂與下顎，就能下載 300 DPI 的單張 JPG，或可到超商、沖印店列印的 4×6 吋排版。照片只在你的裝置上處理，不會上傳；本工具不做去背、美肌或 AI 修圖，因為護照、身分證與健保卡規定都禁止後製照片。</p>
+      <p class="lang-en">TW ID Photo DIY is a free, open-source (MIT) ID photo cropper. Take a photo with your phone or camera, line up the top of the head and the chin with the official guides in your browser, and download a 300 DPI single JPG or a 4×6-inch sheet to print at a convenience store or photo lab. Your photo is processed only on your device and never uploaded. There's no background removal, beauty filter, or AI editing, because passport, national ID, and NHI card rules prohibit altered photos.</p>
+      <div class="table-scroll">
+        <table class="about-table">
+          <caption class="visually-hidden"><span class="lang-zh">支援規格與輸出</span><span class="lang-en">Supported sizes and output</span></caption>
+          <thead>
+            <tr>
+              <th scope="col"><span class="lang-zh">證件</span><span class="lang-en">Document</span></th>
+              <th scope="col"><span class="lang-zh">尺寸</span><span class="lang-en">Size</span></th>
+              <th scope="col"><span class="lang-zh">頭頂至下顎</span><span class="lang-en">Head height</span></th>
+              <th scope="col"><span class="lang-zh">4×6 吋張數</span><span class="lang-en">Per 4×6 sheet</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><span class="lang-zh">護照、身分證</span><span class="lang-en">Passport, national ID</span></th><td>35 × 45 mm</td><td>32–36 mm</td><td>6 / 8</td></tr>
+            <tr><th scope="row"><span class="lang-zh">健保卡、台胞證</span><span class="lang-en">NHI card, Compatriot Permit</span></th><td>35 × 45 mm</td><td><span class="lang-zh">臉約占 70%–80%</span><span class="lang-en">Face 70%–80%</span></td><td>6 / 8</td></tr>
+            <tr><th scope="row"><span class="lang-zh">駕照（1 吋）</span><span class="lang-en">Driver's license (1 in)</span></th><td>28 × 35 mm</td><td>—</td><td>9 / 12</td></tr>
+            <tr><th scope="row"><span class="lang-zh">2 吋半身照</span><span class="lang-en">2-inch head-and-shoulders</span></th><td>42 × 47 mm</td><td>—</td><td>4 / 6</td></tr>
+            <tr><th scope="row"><span class="lang-zh">美國簽證</span><span class="lang-en">U.S. visa</span></th><td>2 × 2 in</td><td>25–35 mm</td><td>2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint"><span class="lang-zh">張數為「安全白邊／緊湊排版」。單張 35 × 45 mm 輸出為 413 × 531 px、不超過 5 MB 的 JPG；美國簽證為 600 × 600 px。規格整理於 <time datetime="2026-12-01">2026 年 12 月 1 日</time>，各證件的拍攝期限、背景與眼鏡規定及官方來源見<a href="guide.html">證件照規格指南</a>。</span><span class="lang-en">Sheet counts are safe margins / compact layout. A single 35 × 45 mm photo exports as a 413 × 531 px JPG under 5 MB; U.S. visa exports at 600 × 600 px. Requirements compiled <time datetime="2026-12-01">December 1, 2026</time>. See the <a href="guide.html?lang=en">requirements guide</a> for photo age, background, glasses rules, and official sources.</span></p>
+    </section>
+
     <footer class="footer">
       <nav class="footer-nav" data-aria="moreInfo">
         <a href="guide.html" data-t="navGuide">證件照規格</a>

@@ -104,7 +104,9 @@ tw-id-photo-diy/
 ├── terms.html                    # Terms of use
 ├── CNAME                         # GitHub Pages custom domain (idphoto.stack-base.com)
 ├── LICENSE                       # MIT License
-├── robots.txt                    # Crawler rules
+├── llms.txt                      # Site summary for AI assistants (llmstxt.org)
+├── llms-full.txt                 # Full requirements and FAQ for AI assistants
+├── robots.txt                    # Search engine and AI crawler rules
 ├── sitemap.xml                   # Sitemap, including language URLs
 ├── README.md                     # Documentation (Traditional Chinese)
 ├── README.en.md                  # Documentation (English)

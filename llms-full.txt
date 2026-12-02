@@ -1,0 +1,220 @@
+# 台灣證件照 DIY (TW ID Photo DIY) — 完整內容 / Full text
+
+> 免費、開源（MIT）的線上證件照裁切工具：https://idphoto.stack-base.com/ 。在瀏覽器內把照片裁成台灣護照、國民身分證、健保卡、台胞證、駕照與美國簽證規格，依頭頂與下顎參考線對齊，下載 300 DPI 單張 JPG 或 4×6 吋沖印排版。照片只在裝置上處理，不上傳。
+>
+> A free, open-source (MIT) browser tool for Taiwan passport, national ID, NHI card, Compatriot Permit, driver's license, and U.S. visa photos. Photos never leave the device.
+
+最後更新 / Last updated: 2026-12-02。規格整理日期 2026-12-01；是否受理以各機關規定為準。
+
+## 工具概要 / About the tool
+
+- 用途：使用者自己拍照後，在瀏覽器中依官方尺寸裁切、對齊，輸出可上傳的單張 JPG 或可到超商、沖印店列印的 4×6 吋排版。
+- 隱私：沒有後端伺服器，照片不上傳；關閉頁面即從記憶體釋放。下載專案後可離線使用。
+- 支援規格：晶片護照、國民身分證、健保卡、台胞證（35 × 45 mm）；駕照 1 吋（28 × 35 mm）；2 吋半身照（42 × 47 mm）；美國簽證（2 × 2 吋）。
+- 對齊方式：頭頂（含頭髮）對齊頭頂線，下巴落在藍色區間內；美國簽證另有眼睛高度區間。
+- 輸出：300 DPI。35 × 45 mm 單張為 413 × 531 px 的 JPG（不超過 5 MB），符合身分證與健保卡數位檔最低要求；美國簽證為 600 × 600 px。
+- 4×6 吋排版張數：35 × 45 mm 安全白邊 6 張、緊湊 8 張；28 × 35 mm 9 張或 12 張；42 × 47 mm 4 張或 6 張；2 × 2 吋 2 張。
+- 刻意不提供去背、美肌、換背景或 AI 修圖，因為官方規定禁止後製、合成與 AI 生成的照片。
+- 介面語言：繁體中文、English、Bahasa Indonesia、Tiếng Việt、ภาษาไทย、日本語、한국어、简体中文。
+- 原始碼：https://github.com/bruce-yang-422/tw-id-photo-diy （MIT License）
+
+## 證件照片規格與來源 / Official photo requirements
+
+整理日期：2026-12-01。各機關可能隨時更新規定，送件前請以受理機關最新公告為準。
+
+| 證件 | 尺寸 | 頭頂至下顎 | 拍攝期限 | 主要來源 |
+| --- | --- | --- | --- | --- |
+| 晶片護照 | 3.5 × 4.5 cm | 3.2–3.6 cm | 6 個月內 | 外交部領事事務局 |
+| 國民身分證 | 3.5 × 4.5 cm | 3.2–3.6 cm | 初領 6 個月內；補換領 2 年內 | 內政部戶政司 |
+| 健保卡 | 2 吋大頭照 | 臉部約占 70%–80% | 2 年內 | 衛福部健保署 |
+| 台胞證 | 依受理管道 | 代辦社採 3.2–3.6 cm | 代辦社採 1 年內 | 國家移民管理局、代辦旅行社 |
+| 駕照 | 1 吋 | 未明訂 | 2 年內 | 監理所 |
+| 美國簽證 | 2 × 2 吋 | 1–1⅜ 吋（相片高度 50%–69%） | 見官方頁面 | 美國國務院 |
+
+### 晶片護照
+
+來源：[外交部領事事務局：晶片護照照片規格與官方圖例](https://www.boca.gov.tw/cp-16-4123-c2932-1.html)（2026-11-26 更新，民國 115 年 11 月版）。
+
+| 項目 | 官方規格摘要 |
+| --- | --- |
+| 尺寸與構圖 | 最近 6 個月內拍攝的彩色照，寬 3.5 cm、高 4.5 cm，不含邊框。取景包含頭部與肩膀上緣，頭頂到下顎須為 3.2–3.6 cm。 |
+| 背景與光線 | 白色系背景，避免雜物、顆粒、陰影與閃光反射。光線需均勻，保留清楚的頭臉輪廓與自然膚色。 |
+| 影像真實性 | 禁止後製修飾、套濾鏡、合成、AI 生成與左右鏡像。應保留本人臉型、五官及痣、胎記、疤痕等特徵。 |
+| 姿勢與表情 | 正面平視、左右置中、嘴巴閉合、表情自然。臉部與頭部輪廓須清楚，建議露出眉毛與耳朵。 |
+| 眼睛與眼鏡 | 雙眼張開且清晰，避免遮擋與紅眼。禁戴粗框眼鏡、有色或黑色鏡片（視障者除外）、有色隱形眼鏡及放大片。鏡框不能遮眼，鏡片不能反光或造成明顯變形。 |
+| 衣著與配件 | 採日常妝容。禁止軍警制服、迷彩及遮臉或改變頭部輪廓的配件。宗教或醫療需求有例外，醫療需求須附證明。 |
+| 拍攝方式 | 對焦清楚，鏡頭距臉至少 1.2 公尺。不得以廣角拍攝或翻拍照片。使用至少 300 萬像素的相機，並採最高畫質及高彩度設定。 |
+| 列印品質 | 直接拍攝符合比例的高畫質原檔，不得在後製時變更原始影像尺寸。以高解析度印在高品質光面相紙上，成品須清晰，沒有墨跡、摺痕或鋸齒。印刷品質不佳或相紙過薄而無法製作者不予採用。 |
+| 嬰幼兒 | 張眼、表情自然、不哭泣。照片中僅有申請人，避免奶嘴、玩具、椅背及協助者入鏡。 |
+
+官方頁面附有實際尺寸示意圖。手冊內的 AI 輔助圖例僅供宣導，申辦照片仍由受理機關審查。
+
+### 國民身分證
+
+來源：[內政部戶政司：國民身分證相片規格](https://www.ris.gov.tw/documents/html/5/3/187.html)。
+
+- **尺寸與時效**：寬 3.5 cm、高 4.5 cm 的彩色照，不含邊框。初領須為最近 6 個月內拍攝，補領與換領為最近 2 年內。近拍頭部與肩膀上緣，頭頂至下顎為 3.2–3.6 cm。
+- **紙本**：繳交一張白底正面薄光面紙相片。高解析度沖印，畫面清晰且無墨跡或摺痕。背面註明姓名、國民身分證統一編號及拍照日期。
+- **數位檔**：亦可繳交 JPG，檔案不超過 5 MB，寬至少 413 px、高至少 531 px。構圖及人像仍須符合相片規格。
+- **人像與光線**：正視鏡頭，張眼、閉嘴、自然表情，可以自然微笑。眼、鼻、口、臉、雙耳輪廓及可辨識的痣、胎記與疤痕均須清楚。光線均勻，膚色自然，避免陰影、反光、紅眼或其他人及物品入鏡。禁止數位潤飾、補強、合成與鏡像。
+- **眼鏡與例外**：鏡架不得遮眼，應避免粗框。不得使用有色眼鏡、有色隱形眼鏡或放大片，視障者可戴有色眼鏡。小耳症患者可用頭髮遮住耳廓，但臉部兩側須清楚。因宗教因素戴頭巾者須露出完整五官與臉部輪廓。
+- **衣著與外觀**：建議穿深色衣服。綁髮、染髮、蓄鬍及配戴耳環或鼻環可接受，須保留清楚的五官與輪廓。因化療或體質導致頭髮稀少者可戴假髮。
+
+### 健保卡
+
+來源：[衛福部健保署：健保卡相片規格範例](https://www.nhi.gov.tw/ch/cp-5014-bd5f2-2683-1.html)。
+
+- 近 2 年內拍攝的 2 吋彩色正面大頭照一張。脫帽，完整保留頭部，置中平視、張眼閉嘴，可自然微笑。健保署以臉部約占相片面積 70%–80% 說明構圖，該頁未列紙本公分尺寸。
+- 背景以淺素色為原則，光線均勻，臉部沒有陰影或閃光反射。只拍本人，避免椅背、玩具及他人入鏡。照片不可修改、合成或鏡像。
+- 眼鏡不得有色、反光或遮眼，視障者可戴有色眼鏡。宗教頭巾須讓五官和臉部邊緣清楚可見。特殊情形經健保署同意可例外。
+- 數位相片接受 JPG、JPEG、GIF、PNG，檔案不超過 5 MB，寬至少 413 px、高至少 531 px。
+
+### 台胞證
+
+- **官方依據**：台胞證簽發指南要求繳交符合《出入境證件相片照相指引》的照片，未在指南中寫明公分尺寸與拍攝期限。送件時請依受理管道確認。來源：[國家移民管理局簽發指南](https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1356367/content.html)。
+- **代辦旅行社說明**：廣禾旅行社收件採近 1 年內的 2 吋彩色白底大頭照，頭頂至下巴 3.2–3.6 cm。人像正面置中、露眉露耳、自然閉嘴，避免修飾五官或抹除辨識特徵。這是單一代辦社的收件標準，不是官方統一公告。來源：[廣禾旅行社台胞證照片說明](https://17tour.tw/%E5%8F%B0%E8%83%9E%E8%AD%89%E7%85%A7%E7%89%87.html)。
+- **代辦拍攝建議**：穿與白底有明顯色差的深色有袖上衣，建議取下眼鏡，避免有色隱形眼鏡及放大片。紙本用清晰、無污損或摺痕的光面相紙。
+
+### 駕照
+
+來源：[臺北市區監理所：駕照補發](https://tpcmv.thb.gov.tw/cp.aspx?n=9424)。
+
+- 繳交本人最近 2 年內拍攝的 1 吋光面、素色背景、脫帽、五官清晰的正面半身彩色照片，同樣式 2 張，不得使用合成照片。
+- 監理所頁面未列公分尺寸。本工具採常見的 1 吋尺寸 2.8 × 3.5 cm。部分非官方資料寫 6 個月內拍攝，送件前請向監理單位確認。
+
+### 美國簽證
+
+來源：[美國國務院：照片構圖範本（Photo Composition Template）](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/photo-composition-template.html)。
+
+- **紙本**：2 × 2 吋（50.8 × 50.8 mm）。頭頂（含頭髮）至下巴為 1–1⅜ 吋（25–35 mm）；從相片底邊量到雙眼為 1⅛–1⅜ 吋（28–35 mm）。
+- **數位檔**：正方形，最小 600 × 600 px，最大 1200 × 1200 px。頭高為相片高度的 50%–69%，眼睛高度（從底邊量起）為 56%–69%。
+- **其他**：完整呈現頭頂到下巴，頭部置中，表情自然並面向鏡頭。自 2016-11-01 起，簽證照片不得配戴眼鏡。
+
+## 沖印 4×6 吋相片 / Printing a 4×6-inch sheet
+
+1. 在工具選「4×6 吋排版」並下載 JPG（300 DPI）。
+2. 到超商或沖印店，選擇一般 4×6 吋相片沖印，不要套用機台的證件照模板。
+3. 若機台有「原尺寸」或「保留全部影像」選項，請開啟，避免照片被放大裁切。
+4. 印好後用尺核對單張尺寸，再沿剪裁線裁切。
+
+注意：ibon 官方說明其 4×6 雷射列印不適用於護照等證件申辦（https://www.ibon.com.tw/printscan_ie.aspx）。辦證請先確認受理機關的相紙規定。
+
+## 常見退件原因 / Common reasons photos are rejected
+
+1. 背景不白或有陰影。
+2. 頭太大或太小：頭頂至下顎不在規定範圍內（如護照 3.2–3.6 cm）。
+3. 眼鏡問題：粗框、有色鏡片、反光或鏡框遮眼；美國簽證不得配戴眼鏡。
+4. 修圖或鏡像：濾鏡、美肌、合成、AI 生成或左右翻轉。
+5. 畫質不足：翻拍、螢幕截圖或解析度過低。
+
+## 常見問題 / FAQ
+
+### 照片會上傳到伺服器嗎？ / Is my photo uploaded to a server?
+
+不會。照片只在你的瀏覽器裡處理，本工具沒有後端伺服器，關閉頁面後照片就從記憶體中釋放。詳見隱私權政策。
+
+No. Your photo is processed in your browser. The tool has no back-end server, and the photo is released from memory when you close the page. See the privacy policy.
+
+### 可以離線使用嗎？ / Can I use it offline?
+
+可以。下載整個專案資料夾並保留結構，之後直接用瀏覽器開啟 index.html，不需要網路。
+
+Yes. Download the whole project folder, keep its structure, and open index.html in your browser. No internet connection is needed.
+
+### 如何清除儲存的語言與主題設定？ / How do I clear the saved language and theme?
+
+這兩項設定存在瀏覽器的本機儲存空間。在瀏覽器設定中清除本網站的資料即可刪除。
+
+Both settings are kept in your browser's local storage. Clear this site's data in your browser settings to delete them.
+
+### 支援哪些證件？ / Which documents are supported?
+
+台灣護照、國民身分證、健保卡、台胞證、台灣駕照（1 吋）、美國簽證（2×2 吋），以及通用 2 吋半身照。各證件規定見證件照規格指南。
+
+The Taiwan passport, national ID card, NHI card, Taiwan Compatriot Permit, Taiwan driver's license (1 inch), U.S. visa (2×2 inches), and a general 2-inch head-and-shoulders photo. See the requirements guide for each document's rules.
+
+### 參考線要怎麼對齊？ / How do I line up the guides?
+
+讓頭頂（含頭髮）對齊上方的頭頂線，下巴落在下方藍色區間內。框外的標尺會標示該證件的規定範圍，例如護照為 32–36 mm。美國簽證另有琥珀色的眼睛高度區間，雙眼要落在其中。
+
+Line up the top of the head, including hair, with the top line, and keep the chin inside the blue band below. The rulers outside the frame show the allowed range, such as 32–36 mm for a passport. U.S. visa photos also have an amber eye-height band, and both eyes should fall inside it.
+
+### 支援哪些檔案格式？ / Which file formats are supported?
+
+JPG、PNG 與 WebP。如果手機照片無法開啟，可以先在相簿中轉存為 JPG，或把相機格式改成「最相容」後重拍。
+
+JPG, PNG, and WebP. If a phone photo won't open, export it as a JPG from your photo library first, or switch the camera to its most compatible format and retake it.
+
+### 為什麼出現「裁切框內有未被原圖覆蓋的區域」？ / Why does it say part of the crop is outside the photo?
+
+照片沒有完全蓋住裁切框，輸出會出現白邊。請移動照片或放大，或按「填滿裁切框」。
+
+The photo doesn't fully cover the crop frame, so the output would have blank edges. Move or enlarge the photo, or select Fill the crop.
+
+### 為什麼提示成品可能模糊？ / Why does it warn that the result may be blurry?
+
+裁切範圍內的原圖像素比輸出尺寸少，照片會被放大。請改用解析度較高的原始照片，或縮小放大倍率。
+
+The cropped area has fewer pixels than the output size, so the photo would be upscaled. Use a higher-resolution original, or zoom in less.
+
+### 一張 4×6 吋相紙可以印幾張？ / How many photos fit on a 4×6-inch sheet?
+
+依規格與留邊設定而定：
+- 35 × 45 mm（護照、身分證、健保卡、台胞證）：安全白邊 6 張，緊湊排版 8 張
+- 28 × 35 mm（駕照 1 吋）：9 張或 12 張
+- 42 × 47 mm（2 吋半身照）：4 張或 6 張
+- 2 × 2 吋（美國簽證）：2 張
+
+It depends on the preset and margin setting:
+- 35 × 45 mm (passport, national ID, NHI card, Compatriot Permit): 6 with safe margins, 8 with the compact layout
+- 28 × 35 mm (1-inch driver's license): 9 or 12
+- 42 × 47 mm (2-inch head-and-shoulders): 4 or 6
+- 2 × 2 inches (U.S. visa): 2
+
+### 「安全白邊」和「緊湊排版」差在哪？ / What's the difference between safe margins and the compact layout?
+
+安全白邊在相紙四周留較寬的空白，萬一沖印機台略微裁切，照片也不會被切到。緊湊排版留白較少，可排更多張，但請確認機台不會裁邊。
+
+Safe margins leave wider blank borders, so the photos survive if the printer trims the edges slightly. The compact layout fits more photos with less border, so make sure the printer doesn't trim.
+
+### 在超商要怎麼印？ / How do I print at a convenience store?
+
+選一般 4×6 吋相片沖印，開啟「原尺寸」或「保留全部影像」選項（若有），不要套用機台的證件照模板。印好後用尺核對尺寸再裁切。ibon 說明其 4×6 雷射列印不適用於護照申辦。詳見沖印說明。
+
+Choose standard 4×6-inch photo printing, turn on the actual-size or full-image option if there is one, and don't use the machine's ID photo template. Measure with a ruler before cutting. ibon states that its 4×6 laser prints are unsuitable for passport applications. See printing.
+
+### 可以用來線上申辦嗎？ / Can I use the output for online applications?
+
+單張證件照輸出為 413 × 531 px 的 JPG，且不超過 5 MB，符合身分證與健保卡數位檔的最低要求；美國簽證輸出 600 × 600 px。實際可否上傳，請依各申辦管道的規定。
+
+The single-photo output is a 413 × 531 px JPG under 5 MB, which meets the minimum for national ID and NHI digital files. U.S. visa output is 600 × 600 px. Whether a channel accepts uploads depends on its own rules.
+
+### 用這個工具做的照片保證會過嗎？ / Is a photo made with this tool guaranteed to be accepted?
+
+不保證。本工具只協助核對構圖與尺寸。背景、光線、表情與眼鏡等項目需要你自行確認，是否受理由受理機關決定。
+
+No. The tool only helps you check framing and size. You need to check the background, lighting, expression, and glasses yourself, and the receiving authority decides whether to accept the photo.
+
+### 為什麼沒有去背、美肌或換背景？ / Why is there no background removal or beauty filter?
+
+護照、身分證與健保卡的規定都禁止後製修飾、合成與 AI 生成的照片。提供這些功能反而可能讓照片被退件。
+
+Passport, national ID, and NHI card rules all prohibit retouched, composited, and AI-generated photos. Offering those features could get your photo rejected.
+
+### 「水平翻轉」什麼時候可以用？ / When should I use Flip horizontally?
+
+只用於把手機前鏡頭存成鏡像的自拍轉回實際方向。官方禁止鏡像照片，不確定時請不要使用。使用翻轉或亮度調整後，自查清單中的「未修飾、未鏡像」項目會停用。
+
+Only to turn a selfie that the front camera saved mirrored back to its true orientation. Official rules prohibit mirrored photos, so if you're unsure, don't use it. After you flip or adjust brightness, the "unretouched and not mirrored" checklist item is disabled.
+
+### 照片要多久內拍的？ / How recent does the photo need to be?
+
+護照 6 個月；身分證初領 6 個月、補換領 2 年；健保卡與駕照 2 年；台胞證依受理管道，代辦社常見為 1 年。
+
+Passport: 6 months. National ID card: 6 months for a first card, 2 years for a replacement. NHI card and driver's license: 2 years. Compatriot Permit: depends on the channel, commonly 1 year at travel agencies.
+
+### 發現錯誤或規格過時，要怎麼回報？ / How do I report a mistake or outdated requirement?
+
+請到 GitHub Issues (https://github.com/bruce-yang-422/tw-id-photo-diy/issues) 開一則 issue，附上瀏覽器、介面語言、證件類型與重現步驟。請用內建範例重現，不要附上個人證件照。
+
+Open an issue on GitHub Issues (https://github.com/bruce-yang-422/tw-id-photo-diy/issues) with your browser, interface language, document type, and steps to reproduce it. Reproduce the problem with the built-in sample, and don't attach a personal ID photo.

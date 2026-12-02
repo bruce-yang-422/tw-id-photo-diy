@@ -876,6 +876,21 @@ input[type="range"]:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 4px colo
 .footer-legal a { color: var(--muted); }
 .footer-legal a:hover { color: var(--accent); }
 
+/* ---------- About (static, crawlable summary) ---------- */
+/* Chinese interfaces show the Chinese copy; every other language shows English. */
+:root:lang(zh) .about .lang-en,
+:root:not(:lang(zh)) .about .lang-zh { display: none; }
+.about { display: grid; gap: .75rem; margin-top: 1.25rem; }
+.about h2 { font-size: 1.0625rem; font-weight: 750; line-height: 1.3; letter-spacing: -.01em; }
+.about p { line-height: 1.7; }
+.about .table-scroll { overflow-x: auto; }
+.about-table { width: 100%; min-width: 30rem; border-collapse: collapse; font-size: .875rem; }
+.about-table th, .about-table td { padding: .55rem .7rem; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
+.about-table thead th { color: var(--muted); font-size: .8125rem; font-weight: 700; white-space: nowrap; }
+.about-table tbody th { font-weight: 650; }
+.about-table td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.about-table tbody tr:last-child > * { border-bottom: 0; }
+
 /* ---------- Mobile dock (tab bar) ---------- */
 .mobile-dock { display: none; }
 

@@ -104,7 +104,9 @@ tw-id-photo-diy/
 ├── terms.html                    # 使用條款
 ├── CNAME                         # GitHub Pages 自訂網域（idphoto.stack-base.com）
 ├── LICENSE                       # MIT 授權條款
-├── robots.txt                    # 搜尋引擎爬取規則
+├── llms.txt                      # 給 AI 助理的網站摘要（llmstxt.org）
+├── llms-full.txt                 # 給 AI 助理的完整規格與問答
+├── robots.txt                    # 搜尋引擎與 AI 爬蟲規則
 ├── sitemap.xml                   # 網站地圖（含各語言網址）
 ├── README.md                     # 說明文件（繁體中文）
 ├── README.en.md                  # 說明文件（English）

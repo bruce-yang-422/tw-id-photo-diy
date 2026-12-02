@@ -1,4 +1,28 @@
+# 歡迎搜尋引擎與 AI 助理引用本站的證件照規格。
+# Search engines and AI assistants are welcome to read and cite this site.
+# Summary for LLMs: https://idphoto.stack-base.com/llms.txt
+# Full text for LLMs: https://idphoto.stack-base.com/llms-full.txt
+
 User-agent: *
+Allow: /
+Disallow: /docs/
+
+# AI search and assistant crawlers
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: CCBot
 Allow: /
 Disallow: /docs/
 
