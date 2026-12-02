@@ -116,7 +116,7 @@
 - **零依賴**：原生 HTML、CSS 與 JavaScript，不需要套件或建置流程。
 - **授權**：以 [MIT 授權條款](../LICENSE)釋出。
 - **SEO**：每頁有 canonical、hreflang、Open Graph 與 Twitter Card，分享圖為 1200 × 630 的 `assets/images/og-image.jpg`（原始檔為同名 SVG）。工具頁使用 WebApplication、規格指南使用 Article、常見問題使用 FAQPage 結構化資料。工具頁支援 `?lang=` 參數，8 種語言各有可索引網址，並列於 `sitemap.xml`。
-- **GEO**：根目錄提供 `llms.txt`（摘要）與 `llms-full.txt`（完整規格與問答），讓生成式搜尋引擎不必執行 JavaScript 就能讀到規格；`robots.txt` 明確允許主要 AI 爬蟲。工具頁底部有靜態的「關於」段落與規格表，結構化資料以 `@graph` 串連 WebSite、Organization、WebApplication 與 HowTo；規格指南的 Article 以 `citation` 列出官方來源。規格變更時，`docs/photo-requirements.md`、`guide.html`、`llms.txt`、`llms-full.txt` 與首頁規格表需一併更新。
+- **GEO**：根目錄提供 `llms.txt`（摘要）與 `llms-full.txt`（完整規格與問答），讓生成式搜尋引擎不必執行 JavaScript 就能讀到規格；`robots.txt` 明確允許主要 AI 爬蟲。規格說明集中在規格指南頁，工具頁不重複放；工具頁結構化資料以 `@graph` 串連 WebSite、Organization、WebApplication 與 HowTo；規格指南的 Article 以 `citation` 列出官方來源。規格變更時，`docs/photo-requirements.md`、`guide.html`、`llms.txt` 與 `llms-full.txt` 需一併更新。
 - **相容性**：支援近期版本的 Chrome、Edge、Safari、Firefox，包含 iOS 與 Android 手機。
 
 ## 介面參考研究
